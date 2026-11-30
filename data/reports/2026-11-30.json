@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-11-30",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3625.60,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco spot bid, 7:40 AM CDMX (8:40 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3653.00,
+  "cierre_previo_aproximado": false,
+  "cambio_usd": -27.40,
+  "cambio_pct": -0.75,
+  "cambio_texto": "−$27.40 (−0.75%) vs cierre previo $3,653.00",
+  "usd_mxn": 19.6598,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-11-27",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2291.7,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Dólar y Fed",
+      "detalle": "El dólar está cerca de un máximo de 20 meses. CME FedWatch descuenta casi por completo un alza de la Fed en la reunión de la próxima semana (8-9 de diciembre). El spot subió 0.2% a $3,661.38 más temprano en Europa. El mes va cerca de −5.5%, la tercera caída mensual seguida.",
+      "fuente": "CNBC/Reuters",
+      "url": "https://www.cnbc.com/2026/11/30/gold-silver-metals-us-federal-reserve-jobs.html"
+    },
+    {
+      "titulo": "Mínimo de 15 meses y perspectiva",
+      "detalle": "El mínimo de la semana pasada fue $3,426.35, el más bajo desde agosto de 2025. La perspectiva de largo plazo se apoya en las compras de bancos centrales, pero el rebote se ve lento e irregular.",
+      "fuente": "Reuters vía MSN",
+      "url": "https://www.msn.com/en-us/money/economy/gold-gains-ground-but-interest-rate-bets-set-it-up-for-third-monthly-decline/ar-AA2ixw0f"
+    },
+    {
+      "titulo": "Rechazo en $3,700 y empleo",
+      "detalle": "El oro no logró sostenerse por encima de $3,700 y retrocedió. El miércoles sale el ADP y el viernes 4 de diciembre la nómina no agrícola.",
+      "fuente": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-11-27/wall-streets-bullish-bets-tick-higher-after-gold-bounces-back-above-3600"
+    }
+  ],
+  "lectura": "Se frenó en $3,700 y baja 0.75%: dólar cerca de máximos de 20 meses y alza de la Fed casi descontada para el 9 dic; noviembre, tercer mes a la baja. Sin piso confirmado; comprar en partes pequeñas. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/428f98ae111281faac5bf24cd08ddf57",
+  "notas": "Rango Kitco del día $3,624.70–$3,703.70."
+}
