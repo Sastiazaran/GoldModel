@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-01",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3645.6,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco spot bid, 7:40 AM CDMX (8:40 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3625.8,
+  "cierre_previo_aproximado": false,
+  "cambio_usd": 19.8,
+  "cambio_pct": 0.55,
+  "cambio_texto": "+$19.80 (+0.55%) vs cierre previo $3,625.80",
+  "usd_mxn": 19.7268,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-11-30",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2312.2,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Dólar se afloja, Fed sigue pesando",
+      "detalle": "El dólar retrocedió desde su máximo de 20 meses tras su mejor mes desde julio 2025. CME FedWatch: ~95% de alza de 25 pb en la reunión de la próxima semana y ~5% de 50 pb. Un empleo fuerte elevaría las apuestas de otra alza en enero.",
+      "fuente": "Reuters vía MSN",
+      "url": "https://www.msn.com/en-us/money/economy/gold-steadies-as-markets-await-us-jobs-data/ar-AA2iBm0d"
+    },
+    {
+      "titulo": "Caída temprana y rebote",
+      "detalle": "En Asia el spot bajó ~0.7% a $3,602 tras un noviembre de −6.4%; luego revirtió la baja al retroceder el dólar.",
+      "fuente": "CNBC/Reuters",
+      "url": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html"
+    },
+    {
+      "titulo": "Empleo de EE.UU. esta semana",
+      "detalle": "JOLTS hoy 9:00 AM CDMX, ADP el miércoles y la nómina no agrícola el viernes 4 de diciembre; la Fed decide el 9 de diciembre.",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-edges-higher-as-us-dollar-retreats-from-20-month-high-202612011100"
+    }
+  ],
+  "lectura": "Respiro de +0.55% porque el dólar se aleja de su máximo de 20 meses, pero el alza de la Fed (~95%) sigue pesando; el empleo del viernes manda. Comprar en partes pequeñas. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/429f98ae111281e8a62bc13d6e12d29f",
+  "notas": "Rango Kitco del día $3,587.20–$3,677.20. Verificación del modelo: vence hoy el pronóstico a 5 días con datos del 24 nov 2026; objetivo 3623.00 USD (sin_cambio); real 3645.60 USD; error +22.60 USD (+0.62%); sin dirección que calificar; conteo en vivo 6/16 (37.5%)."
+}
