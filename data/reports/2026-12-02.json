@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-02",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3648.60,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco spot bid, 7:32 AM CDMX (8:32 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3605.60,
+  "cierre_previo_aproximado": true,
+  "cambio_usd": 43.00,
+  "cambio_pct": 1.19,
+  "cambio_texto": "+$43.00 (+1.19%) vs cierre ~$3,605.60; rango del día $3,569.90–$3,650.70 (tocó ~$3,570 en la madrugada)",
+  "usd_mxn": 19.6533,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-01",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2305.43,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Rebote desde la madrugada",
+      "detalle": "El spot bajó 0.5% a $3,586.70 en Asia, con el dólar cerca de un máximo de 21 meses. CME FedWatch: 88% de una alza de 25 pb el 9 de diciembre y 11.6% de 50 pb. UBS recortó su objetivo de fin de 2026 a $4,250, desde $4,500. Después hubo compras en la baja cuando el dólar se aflojó.",
+      "fuente": "Reuters vía BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-drops-as-dollar-firms-us-jobs-data-in-focus/article71767761.ece"
+    },
+    {
+      "titulo": "ADP en línea",
+      "detalle": "Las nóminas privadas sumaron 76,000 en noviembre, 1,000 por encima del consenso de Dow Jones. Octubre se revisó a 67,000. El salario base subió 3.3% interanual.",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+      "titulo": "Dólar y Medio Oriente",
+      "detalle": "FXStreet dice que aparecieron compradores en la baja ante un retroceso modesto del dólar, mientras las tensiones en Medio Oriente limitan las pérdidas del dólar.",
+      "fuente": "FXStreet",
+      "url": "https://x.com/FXStreetNews/status/2128052449462067275"
+    }
+  ],
+  "lectura": "Buen rebote, pero la Fed sigue pesando; si el empleo del viernes sale fuerte, puede devolver lo ganado. Si piensan comprar, mejor en partes pequeñas y espaciadas, con dinero que no necesiten pronto. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/42af98ae1112817bbfe3d24be53f9227",
+  "notas": "Rango Kitco del día $3,569.90–$3,650.70 (tocó ~$3,570 en la madrugada). Próximos: empleo EE.UU. 2026-12-04 07:30 CDMX; inflación México (INEGI) 2026-12-09 06:00 CDMX; decisión de la Fed 2026-12-09 13:00 CDMX; inflación EE.UU. (CPI) 2026-12-10 07:30 CDMX."
+}

@@ -352,7 +352,9 @@ def descargar_tesoro(
     data/raw y no se vuelven a bajar. El año en curso y el anterior sí,
     porque ahí están los datos nuevos.
     """
-    tipo = "daily_treasury_real_yield_curve" if real else "daily_treasury_yield_curve"
+    # El CSV viejo daily-treasury-rates.csv/{año}/all ahora responde 404.
+    # El archivo anual vigente está en daily-treasury-rate-archives.
+    prefijo = "par-real-yield-curve-rates" if real else "par-yield-curve-rates"
     anio_inicio = int(inicio[:4])
     anio_fin = int(fin[:4])
     pedazos: list[pd.Series] = []
@@ -362,8 +364,7 @@ def descargar_tesoro(
         refrescar = anio >= anio_fin - 1
         url = (
             "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
-            f"daily-treasury-rates.csv/{anio}/all?type={tipo}"
-            f"&field_tdr_date_value={anio}&page&_format=csv"
+            f"daily-treasury-rate-archives/{prefijo}-{anio}.csv"
         )
         texto = None
         if ruta.exists() and not refrescar:
