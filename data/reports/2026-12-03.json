@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-03",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3765.1,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco bid, 7:38 AM CDMX (8:38 NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3658.9,
+  "cierre_previo_aproximado": false,
+  "cambio_usd": 106.2,
+  "cambio_pct": 2.9,
+  "cambio_texto": "+$106.20 (+2.90%) vs cierre $3,658.90; rango del día $3,637.40–$3,778.30",
+  "usd_mxn": 19.6127,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-02",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2374.1,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Empleo de EE.UU. más flojo y máximo de dos semanas",
+      "detalle": "Reuters: spot +2.6% a $3,753.76 (12:24 GMT) tras datos de empleo más flojos de lo esperado; el ADP mostró desaceleración y revisión a la baja. Venta de cripto empujó compras de refugio.",
+      "fuente": "Reuters vía Investing.com",
+      "url": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785"
+    },
+    {
+      "titulo": "Dólar a la baja",
+      "detalle": "El oro toca máximo de dos semanas mientras el dólar retrocede, con el empleo de EE.UU. en la mira.",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-hits-two-week-high-as-us-dollar-slips-us-employment-data-in-focus-202612031111"
+    },
+    {
+      "titulo": "Fed y nómina del viernes",
+      "detalle": "Se espera alza de la Fed el 9 dic; ActivTrades: un empleo flojo llevaría el oro hacia $3,700, uno fuerte a probar $3,500.",
+      "fuente": "Reuters vía Investing.com",
+      "url": "https://www.investing.com/news/economy-news/gold-extends-gains-as-markets-brace-for-key-us-jobs-report-5063785"
+    }
+  ],
+  "lectura": "Brinco de +2.90% a máximo de dos semanas con empleo de EE.UU. más flojo, dólar a la baja y refugio por la caída de cripto. La Fed (alza esperada el 9 dic) sigue pesando; el empleo del viernes decide. Comprar en partes pequeñas. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/42bf98ae11128182a24bc81369d183e2",
+  "notas": "Rango Kitco del día $3,637.40–$3,778.30. Próximos: Empleo EE.UU. (nómina) 2026-12-04 07:30 CDMX; Inflación México (INEGI) 2026-12-09 06:00; Decisión de la Fed 2026-12-09 13:00; Inflación EE.UU. (CPI) 2026-12-10 07:30. Tweets: https://x.com/Reuters/status/2128440397462478950 ; https://x.com/Reuters/status/2128452972631789575 ; https://x.com/FXStreetNews/status/2128444253659348994."
+}
