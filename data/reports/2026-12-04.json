@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-04",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3688.2,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco bid, 7:34 AM CDMX (8:34 NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3732.7,
+  "cierre_previo_aproximado": false,
+  "cambio_usd": -44.5,
+  "cambio_pct": -1.19,
+  "cambio_texto": "−$44.50 (−1.19%) vs cierre $3,732.70; rango del día $3,630.00–$3,754.70",
+  "usd_mxn": 19.6772,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-03",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2333.3,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Nómina de EE.UU. negativa",
+      "detalle": "Noviembre −6K vs +90K esperado; octubre revisado a +144K, septiembre a +3K; desempleo 4.0%. El spot recortó pérdidas a −0.8% ($3,705.31).",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/us-nonfarm-payrolls-expected-to-rise-in-november-202612040930"
+    },
+    {
+      "titulo": "Dólar en máximo de 21 meses",
+      "detalle": "Antes del dato, spot −2.2% a $3,648.49; DXY en máximo de 21 meses, sexta semana al alza. Alza de 0.25 de la Fed el 9 dic descontada, ~10% a 0.50 (CME FedWatch).",
+      "fuente": "Reuters vía CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data.html"
+    },
+    {
+      "titulo": "Venta de tecnología",
+      "detalle": "Nasdaq 100 futures −2.2% por dudas sobre IA; ventas de oro para conseguir efectivo. DXY 105.25.",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-tumbles-ahead-of-us-nonfarm-payrolls-amid-tech-rout-and-us-dollar-rally-202612041051"
+    }
+  ],
+  "lectura": "Baja −1.19% por dólar en máximo de 21 meses y venta de tecnología; la nómina de −6K (vs +90K) le dio respiro. Fed el 9 dic decide. Comprar en partes pequeñas, sin prisa. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/42cf98ae111281d99f1bfbfd38403d4c",
+  "notas": "Rango Kitco del día $3,630.00–$3,754.70. Próximos: Inflación México (INEGI) 2026-12-09 06:00; Decisión de la Fed 2026-12-09 13:00; Inflación EE.UU. (CPI) 2026-12-10 07:30 (CDMX). Tweets: https://x.com/FirstSquawk/status/2128844783342977402 ; https://x.com/DeItaone/status/2128844769849983130 ; https://x.com/Reuters/status/2128768829190721876 ; https://x.com/CNBC/status/2128845171135574204."
+}
