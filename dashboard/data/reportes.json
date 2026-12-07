@@ -1531,5 +1531,48 @@
     "lectura": "Baja −1.19% por dólar en máximo de 21 meses y venta de tecnología; la nómina de −6K (vs +90K) le dio respiro. Fed el 9 dic decide. Comprar en partes pequeñas, sin prisa. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/42cf98ae111281d99f1bfbfd38403d4c",
     "notas": "Rango Kitco del día $3,630.00–$3,754.70. Próximos: Inflación México (INEGI) 2026-12-09 06:00; Decisión de la Fed 2026-12-09 13:00; Inflación EE.UU. (CPI) 2026-12-10 07:30 (CDMX). Tweets: https://x.com/FirstSquawk/status/2128844783342977402 ; https://x.com/DeItaone/status/2128844769849983130 ; https://x.com/Reuters/status/2128768829190721876 ; https://x.com/CNBC/status/2128845171135574204."
+  },
+  {
+    "fecha": "2026-12-07",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3752.9,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid, 7:36 AM CDMX (8:36 NY)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3794.1,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": -41.2,
+    "cambio_pct": -1.09,
+    "cambio_texto": "−$41.20 (−1.09%) vs cierre $3,794.10; rango $3,750.10–$3,823.40 (máximo desde 18 nov)",
+    "usd_mxn": 19.7427,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-04",
+    "usd_mxn_fuente": "Banxico FIX",
+    "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+    "mxn_por_gramo": 2382.1,
+    "mxn_por_gramo_aproximado": null,
+    "drivers": [
+      {
+        "titulo": "Se regresa desde máximo de dos semanas",
+        "detalle": "Spot casi sin cambio en $3,791.18 a las 09:19 GMT tras tocar $3,822.83 (máximo desde 18 nov); el viernes subió 1.6% por la nómina de −6,000 empleos.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/"
+      },
+      {
+        "titulo": "Dólar y bonos",
+        "detalle": "El dólar sigue en su nivel más alto del año y el bono a 10 años en 5.03%, lo que limita al oro.",
+        "fuente": "Reuters / FirstSquawk",
+        "url": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/"
+      },
+      {
+        "titulo": "Fed y CPI",
+        "detalle": "Se espera alza de 25 pb el 9 dic; CPI de EE.UU. el 10 dic. China extendió compras de oro a 25 meses seguidos.",
+        "fuente": "Reuters vía CNBC",
+        "url": "https://www.cnbc.com/2026/12/07/gold-falls-as-firm-dollar-shifts-focus-to-fed-meeting.html"
+      }
+    ],
+    "lectura": "Baja −1.09% tras tocar $3,823 (máximo desde 18 nov); pesa el dólar en máximo del año y el 10 años >5%. Fed el 9 dic y CPI el 10. Comprar en partes pequeñas, sin prisa. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/42ff98ae1112814b9fd0c66f25decdb8",
+    "notas": "Vencía la de datos del 30 nov: baja −0.035% a $3,654.80; real $3,752.90; error +$98.10 (+2.68%), dirección incorrecta; récord en vivo 6/17 (35.3%)."
   }
 ]
