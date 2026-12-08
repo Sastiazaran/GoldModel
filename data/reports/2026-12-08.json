@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-08",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3756.9,
+  "precio_aproximado": null,
+  "precio_fuente": "Kitco, lectura de la mañana (7:31 AM, hora del centro de México)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3780.1,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": -23.2,
+  "cambio_pct": -0.61,
+  "cambio_texto": "−$23.20 (−0.61%) vs cierre $3,780.10; rango $3,757.20–$3,796.20; ayer tocó $3,822.83 (máximo desde 18 nov)",
+  "usd_mxn": 19.8195,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-07",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/SieDivulgacion/en/directorio/tema/6",
+  "mxn_por_gramo": 2393.9,
+  "mxn_por_gramo_aproximado": null,
+  "drivers": [
+    {
+      "titulo": "Fed",
+      "detalle": "Quieto antes de la Fed del miércoles 9; CME FedWatch da 95% a un alza de 25 pb y 5% a 50 pb. VT Markets ve rango hasta la decisión: resistencia ~$3,850, soporte ~$3,700; una ruta más dura para 2027 podría llevarlo hacia $3,600.",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/"
+    },
+    {
+      "titulo": "Dólar",
+      "detalle": "El DXY rebota a ~104.85, cerca del máximo de 21 meses (105.31); se espera que la Fed suba a 4.00%–4.25% y el mercado descuenta dos o tres alzas más en 2027.",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-consolidates-below-3-800-amid-pre-fed-caution-us-dollar-rebound-202612081111"
+    },
+    {
+      "titulo": "Bancos centrales",
+      "detalle": "China extendió sus compras en noviembre y probablemente rebasó a Francia e Italia en reservas de oro.",
+      "fuente": "Reuters",
+      "url": "https://x.com/Reuters/status/2130178070359261316"
+    },
+    {
+      "titulo": "Calendario",
+      "detalle": "Mié 9: inflación México 6:00 AM y decisión de la Fed 1:00 PM; jue 10: CPI de EE.UU. 7:30 AM (hora CDMX).",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/gold-metals-silver-dollar-federal-reserve.html"
+    }
+  ],
+  "lectura": "Rango $3,700–$3,850 hasta la Fed. Si se compra, en partes pequeñas y después de ver qué dice la Fed sobre 2027.",
+  "notion_url": "https://app.notion.com/p/430f98ae111281b1b98acc72ad82003e",
+  "notas": "model check: due today was the 2026-12-01-data 5d \"sin cambio\" target $3,673.00; actual $3,756.90, error +$83.90 (+2.28%), flat so not scored; live record stays 6/17 (35.3%). No es asesoría financiera."
+}
