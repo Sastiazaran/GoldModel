@@ -1623,5 +1623,54 @@
     "lectura": "Rango $3,700–$3,850 hasta la Fed. Si se compra, en partes pequeñas y después de ver qué dice la Fed sobre 2027.",
     "notion_url": "https://app.notion.com/p/430f98ae111281b1b98acc72ad82003e",
     "notas": "model check: due today was the 2026-12-01-data 5d \"sin cambio\" target $3,673.00; actual $3,756.90, error +$83.90 (+2.28%), flat so not scored; live record stays 6/17 (35.3%). No es asesoría financiera."
+  },
+  {
+    "fecha": "2026-12-09",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3774.5,
+    "precio_aproximado": false,
+    "precio_fuente": "Kitco bid, ~7:35 AM CDMX (13:34 UTC)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3758.3,
+    "cierre_previo_aproximado": false,
+    "cambio_usd": 16.2,
+    "cambio_pct": 0.43,
+    "cambio_texto": "+$16.20 (+0.43%) vs cierre $3,758.30; bid $3,774.50, ask $3,776.50; rango del día $3,736.10–$3,789.30",
+    "usd_mxn": 19.9158,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-08",
+    "usd_mxn_fuente": "Banxico FIX",
+    "usd_mxn_url": "https://www.banxico.org.mx/apps/dao-web/4/52/Fix48.html",
+    "mxn_por_gramo": 2416.84,
+    "mxn_por_gramo_aproximado": true,
+    "drivers": [
+      {
+        "titulo": "Fed hoy a la 1:00 PM",
+        "detalle": "La Fed decide hoy a la 1:00 PM (CDMX). CME FedWatch da 94% a un alza de 25 pb y 6% a 50 pb. El spot subía 0.1% a $3,759.95 a las 08:11 GMT.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/"
+      },
+      {
+        "titulo": "Dólar cerca de máximo de 21 meses",
+        "detalle": "El índice dólar en 104.77, cerca de su nivel más alto en 21 meses, antes de la decisión de la Fed.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/business/dollar-near-21-month-high-ahead-fed-decision-kiwi-jumps-after-rbnz-hike-2026-12-09/"
+      },
+      {
+        "titulo": "ETF de oro y CPI de EE.UU.",
+        "detalle": "El World Gold Council: los ETF de oro perdieron 1,600 millones de dólares en noviembre y cortaron cuatro meses de entradas. Han Tan (Bybit): un CPI por debajo de lo esperado podría acercar el oro a $4,000; uno alto, de vuelta hacia $3,600. El CPI de EE.UU. sale el jueves 10 de diciembre a las 7:30 AM (CDMX).",
+        "fuente": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/gold-federal-reserve-metals-silver.html"
+      },
+      {
+        "titulo": "Inflación de México",
+        "detalle": "INEGI: la inflación de noviembre fue 3.88% anual.",
+        "fuente": "INEGI",
+        "url": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf"
+      }
+    ],
+    "lectura": "Si la Fed suena muy dura, el oro podría bajar hacia $3,600; si la inflación de EE.UU. sale baja, podría acercarse a $4,000. Si piensan comprar, mejor en partes pequeñas y después de ver a la Fed. No es asesoría financiera.",
+    "notion_url": null,
+    "notas": "WhatsApp a la familia: Buenos días 🌞 Así va el oro hoy, miércoles 9 de diciembre:\n• Precio: US$3,774.50 la onza, +$16.20 (+0.43%) vs el cierre de ayer. En la madrugada bajó a $3,736 y rebotó; anda quieto esperando a la Fed.\n• En pesos: ~$2,417 por gramo (tipo de cambio FIX de Banxico del 8 dic: 19.9158). El peso se debilitó un poco, así que en pesos sube más.\n• Qué lo mueve: hoy a la 1:00 PM decide la Fed y el mercado da 94% a que suba tasas 0.25; lo que más va a pesar es lo que diga de 2027. El dólar sigue firme cerca de su nivel más alto en casi dos años, y los fondos de oro tuvieron salidas en noviembre.\n• Esta semana: hoy salió la inflación de México de noviembre en 3.88%. Mañana jueves 10 a las 7:30 AM sale la de EE.UU.\n• Mi lectura: si la Fed suena muy dura, el oro podría bajar hacia $3,600; si la inflación de EE.UU. sale baja, podría acercarse a $4,000. Si piensan comprar, mejor en partes pequeñas y después de ver a la Fed.\nNo es asesoría financiera 🙌\nOtras fuentes: https://www.wsj.com/finance/investing/gold-prices-fall-ahead-of-fed-decision-8525bc87 ; https://x.com/FXStreetNews/status/2130591010329678046 ; https://x.com/KitcoNewsNOW/status/2130454363747332320 ; https://x.com/FirstSquawk/status/2130540083417858288. Verificación del modelo: vence hoy la de datos del 2 dic: baja −0.081% a $3,674.53 (desde GC=F $3,677.50, señal débil); real $3,774.50; error +$99.97 (+2.72%), dirección incorrecta; récord en vivo 6/18 (33.3%). También vence la de 20 días con datos del 10 nov: alza +3.98% a $4,190.60 (desde GC=F $4,030.20); real $3,774.50; error −$416.10 (−9.93%), dirección incorrecta."
   }
 ]
