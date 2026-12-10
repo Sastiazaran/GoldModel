@@ -399,6 +399,35 @@ def descargar_tesoro(
     return serie.loc[inicio:fin]
 
 
+def punto_cpi_bls(punto: dict) -> tuple[pd.Timestamp, float] | None:
+    """Un mes del IPC del BLS, o None si no es un mes con número.
+
+    M13 es el promedio del año y no entra. Un guion ('-') es un hueco
+    publicado, por ejemplo un mes sin dato por el cierre del gobierno.
+    Ese mes no se inventa.
+    """
+    periodo = str(punto.get("period", ""))
+    if not periodo.startswith("M") or periodo == "M13":
+        return None
+    try:
+        mes = int(periodo[1:])
+    except ValueError:
+        return None
+    if not 1 <= mes <= 12:
+        return None
+    try:
+        numero = float(punto.get("value"))
+    except (TypeError, ValueError):
+        return None
+    if not np.isfinite(numero):
+        return None
+    try:
+        anio = int(punto["year"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    return pd.Timestamp(year=anio, month=mes, day=1), numero
+
+
 def descargar_cpi_bls(sesion: requests.Session, avisos: list[str]) -> pd.Series:
     """IPC de Estados Unidos, ajustado por estacionalidad.
 
@@ -431,18 +460,16 @@ def descargar_cpi_bls(sesion: requests.Session, avisos: list[str]) -> pd.Series:
             if cuerpo.get("status") != "REQUEST_SUCCEEDED":
                 raise RuntimeError(cuerpo.get("message"))
             for punto in cuerpo["Results"]["series"][0]["data"]:
-                periodo = str(punto.get("period", ""))
-                if not periodo.startswith("M") or periodo == "M13":
+                leido = punto_cpi_bls(punto)
+                if leido is None:
+                    periodo = str(punto.get("period", ""))
+                    if periodo.startswith("M") and periodo != "M13":
+                        avisos.append(
+                            "El BLS no trae número para el IPC de "
+                            f"{punto.get('year')}-{periodo} ({punto.get('value')!r}). Ese mes no entra."
+                        )
                     continue
-                mes = int(periodo[1:])
-                if not 1 <= mes <= 12:
-                    continue
-                filas.append(
-                    (
-                        pd.Timestamp(year=int(punto["year"]), month=mes, day=1),
-                        float(punto["value"]),
-                    )
-                )
+                filas.append(leido)
             time.sleep(0.2)
     except Exception as error:  # noqa: BLE001
         cache = _leer_serie_cache("cpi_bls", solo_positivos=True)

@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-10",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3769.90,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco bid, ~7:33 AM CDMX (13:33 UTC)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3831.70,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": -61.80,
+  "cambio_pct": -1.61,
+  "cambio_texto": "−$61.80 (−1.61%) vs cierre $3,831.70; bid $3,769.90, ask $3,771.90; rango del día $3,753.80–$3,842.60",
+  "usd_mxn": 19.7590,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-09",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/SieDivulgacion/es/directorio/tema/6",
+  "mxn_por_gramo": 2394.89,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Fed sube y anuncia más alzas",
+      "detalle": "La Fed subió 25 pb a 4.00–4.25% (unánime) y señaló otros 50 pb de alzas; el spot cayó ~1.8% desde el máximo de 3 semanas ($3,853.67 el miércoles).",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+    },
+    {
+      "titulo": "CPI de EE.UU. hoy",
+      "detalle": "El CPI de noviembre salió a las 7:30 AM CDMX; core esperado 2.9% desde 2.6% (FXStreet).",
+      "fuente": "X/FXStreet",
+      "url": "https://x.com/FXStreetNews/status/2131011247722086492"
+    },
+    {
+      "titulo": "BCE el 17 dic",
+      "detalle": "El BCE subiría su tasa de depósito a 2.75% el 17 de diciembre (sondeo Reuters vía CNBC).",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/gold-platinum-metals-federal-reserve.html"
+    }
+  ],
+  "lectura": "Después del brinco a máximos de tres semanas es normal que corrija, y con la Fed en plan duro le cuesta subir fuerte. Si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/432f98ae111281049dd5d11f1575934f",
+  "notas": "WhatsApp a la familia: Buenos días 🌞 Así va el oro hoy, jueves 10 de diciembre:\n• Precio: US$3,769.90 la onza, −$61.80 (−1.61%) vs el cierre de ayer. Ayer brincó casi 2% hasta su nivel más alto en tres semanas y hoy se regresa.\n• En pesos: ~$2,395 por gramo (FIX de Banxico del 9 dic: 19.7590). El peso se fortaleció, así que en pesos baja un poco más.\n• Qué lo mueve: la Fed subió tasas 0.25 ayer (a 4.00–4.25%) y dejó ver más alzas para el próximo año. Con tasas altas por más tiempo, el oro pierde atractivo y el dólar se recupera.\n• Hoy y esta semana: a las 7:30 AM salió la inflación de EE.UU.; si viene alta presiona al oro, si viene baja le da aire. El jueves 17 deciden Banxico (1:00 PM) y el Banco Central Europeo.\n• Mi lectura: después del brinco es normal que corrija, y con la Fed en plan duro le cuesta subir fuerte. Si piensan comprar, mejor en partes pequeñas y sin prisa.\nNo es asesoría financiera 🙌"
+}

@@ -24,6 +24,7 @@ from datos import (
     fecha_publicacion_gld,
     pegar_cpi_sin_adelanto,
     pegar_publicado,
+    punto_cpi_bls,
     rellenar_hacia_adelante,
     tabla_publicacion_cpi,
     variacion_anual_ipc,
@@ -54,6 +55,29 @@ def probar_publicacion_cae_en_dia_habil() -> None:
     assert fecha_publicacion_cpi(pd.Timestamp("2020-02-01")) == pd.Timestamp("2020-03-16")
     # 15 de abril de 2020 fue miércoles y se queda.
     assert fecha_publicacion_cpi(pd.Timestamp("2020-03-01")) == pd.Timestamp("2020-04-15")
+
+
+def probar_ipc_del_bls_no_inventa_un_mes_sin_numero() -> None:
+    # Octubre 2025 salió como '-' por el cierre del gobierno. No es un índice.
+    hueco = punto_cpi_bls(
+        {"year": "2025", "period": "M10", "value": "-", "footnotes": [{"code": "X"}]}
+    )
+    assert hueco is None
+    # M13 es el promedio del año, no un mes.
+    assert punto_cpi_bls({"year": "2025", "period": "M13", "value": "320.1"}) is None
+    mes = punto_cpi_bls({"year": "2026", "period": "M11", "value": "337.196"})
+    assert mes is not None
+    assert mes[0] == pd.Timestamp("2026-11-01")
+    assert abs(mes[1] - 337.196) < 1e-12
+    # Un hueco en la serie no corre la variación anual al mes equivocado.
+    indice = pd.Series(
+        [100.0, 110.0, 121.0],
+        index=pd.to_datetime(["2024-10-01", "2024-11-01", "2025-11-01"]),
+    )
+    tabla = tabla_publicacion_cpi(indice)
+    noviembre = tabla.loc[tabla["mes_referencia"] == pd.Timestamp("2025-11-01")].iloc[0]
+    assert abs(noviembre["cpi_anual"] - 10.0) < 1e-9
+    assert pd.Timestamp("2025-10-01") not in set(tabla["mes_referencia"])
 
 
 def probar_variacion_anual_mira_atras() -> None:
@@ -477,6 +501,7 @@ def probar_reportes_de_octubre_no_inventan_huecos() -> None:
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
+        "2026-12-10",
     ]
     hoy = por_fecha["2026-10-28"]
     assert hoy["precio_usd_oz"] == 4047
@@ -993,6 +1018,27 @@ def probar_reportes_de_octubre_no_inventan_huecos() -> None:
     assert "+$99.97" in hoy09["notas"]
     assert "6/18" in hoy09["notas"]
     assert "4,190.60" in hoy09["notas"]
+    hoy10 = por_fecha["2026-12-10"]
+    assert hoy10["sesion"] == "con_registro"
+    assert hoy10["precio_usd_oz"] == 3769.90
+    assert hoy10["precio_aproximado"] is False
+    assert hoy10["cierre_previo_usd_oz"] == 3831.70
+    assert hoy10["cierre_previo_aproximado"] is None
+    assert hoy10["cambio_usd"] == -61.80
+    assert hoy10["cambio_pct"] == -1.61
+    assert hoy10["usd_mxn"] == 19.7590
+    assert hoy10["usd_mxn_fecha"] == "2026-12-09"
+    assert hoy10["mxn_por_gramo"] == 2394.89
+    assert hoy10["mxn_por_gramo_aproximado"] is True
+    assert hoy10["notion_url"] == "https://app.notion.com/p/432f98ae111281049dd5d11f1575934f"
+    assert hoy10["lectura"]
+    assert hoy10["drivers"][0]["url"].startswith("https://")
+    assert "3,753.80" in hoy10["cambio_texto"]
+    assert "3,842.60" in hoy10["cambio_texto"]
+    assert "3,771.90" in hoy10["cambio_texto"]
+    assert "Buenos días" in hoy10["notas"]
+    assert "US$3,769.90" in hoy10["notas"]
+    assert "19.7590" in hoy10["notas"]
     for fecha in ("2026-10-24", "2026-10-25"):
         vacio = por_fecha[fecha]
         assert vacio["sesion"] == "sin_registro"
