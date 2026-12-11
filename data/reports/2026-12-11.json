@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-11",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3728.90,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco bid, ~7:38 AM CDMX (8:38 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3682.20,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": 46.70,
+  "cambio_pct": 1.27,
+  "cambio_texto": "+$46.70 (+1.27%) vs cierre $3,682.20; bid $3,728.90, ask $3,730.90; rango del día $3,640.90–$3,741.10",
+  "usd_mxn": 19.8703,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-10",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2382.19,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Rebote tras la caída de casi 4% del jueves",
+      "detalle": "El spot sube ~1.1% después de tocar $3,640.99, mínimo desde el 4 de diciembre; el jueves cayó casi 4% por la Fed dura, inflación subyacente persistente y venta en bolsas.",
+      "fuente": "Reuters",
+      "url": "https://www.zawya.com/en/business/commodities/gold-rises-on-softer-oil-and-yields-set-for-weekly-loss-on-fed-rate-hike-bets-2909467"
+    },
+    {
+      "titulo": "Petróleo, dólar y rendimientos a la baja",
+      "detalle": "El crudo cayó casi 5% a mínimos desde agosto tras el voto de la Cámara de EE.UU. para frenar la participación en la guerra con Irán; el bono a 10 años bajó 4 pb a mínimo de dos semanas y el dólar se alejó de su máximo de 21 meses.",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-bounces-back-above-3-700-as-us-dollar-retreats-hawkish-fed-outlook-caps-gains-202612111101"
+    },
+    {
+      "titulo": "Fed dura limita el rebote",
+      "detalle": "La Fed subió 25 pb a 4.00–4.25% y proyecta más alzas en 2027; el CPI de noviembre dejó la inflación anual en 3.7% y el core en 2.9%. El oro va camino a perder casi 2% en la semana.",
+      "fuente": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-10/gold-price-sees-further-selling-pressure-us-inflation-remains-stubbornly"
+    }
+  ],
+  "lectura": "El rebote da un respiro, pero con la Fed en tono duro no conviene dar por hecho que ya cambió la tendencia. Si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/433f98ae111281bcbbbfff5f1abef572",
+  "notas": "WhatsApp a la familia: Buenos días 🌞 Así va el oro hoy, viernes 11 de diciembre:\n• Precio: US$3,728.90 la onza, +$46.70 (+1.27%) vs el cierre de ayer. Ayer cayó casi 4% y en la madrugada tocó unos $3,641, su nivel más bajo desde el 4 de diciembre; hoy se recupera.\n• En pesos: ~$2,382 por gramo (FIX de Banxico del 10 dic: 19.8703).\n• Qué lo mueve: el petróleo bajó casi 5% a su nivel más bajo desde agosto, y también cedieron el dólar y las tasas de los bonos de EE.UU. Aun así va camino a perder casi 2% en la semana, porque la Fed subió tasas el miércoles y dejó ver más alzas.\n• Esta semana: hoy no hay evento del oro en el calendario. El jueves 17 decide Banxico a la 1:00 PM, y eso mueve el precio en pesos.\n• Mi lectura: el rebote da un respiro, pero con la Fed en tono duro no conviene dar por hecho que ya cambió la tendencia. Si piensan comprar, mejor en partes pequeñas y sin prisa.\nNo es asesoría financiera 🙌\nVerificación del modelo: vence hoy la de 5 días con datos del 4 dic: sin cambio en $3,661.30; real $3,728.90; error +$67.60 (+1.85%); sin dirección que calificar; récord en vivo 6/19 (31.6%)."
+}

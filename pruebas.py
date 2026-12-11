@@ -502,6 +502,7 @@ def probar_reportes_de_octubre_no_inventan_huecos() -> None:
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
+        "2026-12-11",
     ]
     hoy = por_fecha["2026-10-28"]
     assert hoy["precio_usd_oz"] == 4047
@@ -1039,6 +1040,30 @@ def probar_reportes_de_octubre_no_inventan_huecos() -> None:
     assert "Buenos días" in hoy10["notas"]
     assert "US$3,769.90" in hoy10["notas"]
     assert "19.7590" in hoy10["notas"]
+    hoy11 = por_fecha["2026-12-11"]
+    assert hoy11["sesion"] == "con_registro"
+    assert hoy11["precio_usd_oz"] == 3728.90
+    assert hoy11["precio_aproximado"] is False
+    assert hoy11["cierre_previo_usd_oz"] == 3682.20
+    assert hoy11["cierre_previo_aproximado"] is None
+    assert hoy11["cambio_usd"] == 46.70
+    assert hoy11["cambio_pct"] == 1.27
+    assert hoy11["usd_mxn"] == 19.8703
+    assert hoy11["usd_mxn_fecha"] == "2026-12-10"
+    assert hoy11["mxn_por_gramo"] == 2382.19
+    assert hoy11["mxn_por_gramo_aproximado"] is True
+    assert hoy11["notion_url"] == "https://app.notion.com/p/433f98ae111281bcbbbfff5f1abef572"
+    assert hoy11["lectura"]
+    assert hoy11["drivers"][0]["url"].startswith("https://")
+    assert "3,640.90" in hoy11["cambio_texto"]
+    assert "3,741.10" in hoy11["cambio_texto"]
+    assert "3,730.90" in hoy11["cambio_texto"]
+    assert "Buenos días" in hoy11["notas"]
+    assert "US$3,728.90" in hoy11["notas"]
+    assert "19.8703" in hoy11["notas"]
+    assert "3,661.30" in hoy11["notas"]
+    assert "+$67.60" in hoy11["notas"]
+    assert "6/19" in hoy11["notas"]
     for fecha in ("2026-10-24", "2026-10-25"):
         vacio = por_fecha[fecha]
         assert vacio["sesion"] == "sin_registro"
