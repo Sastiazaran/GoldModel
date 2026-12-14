@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-14",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3704.00,
+  "precio_aproximado": false,
+  "precio_fuente": "Kitco bid, ~7:30 AM CDMX (8:30 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3729.80,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": -25.80,
+  "cambio_pct": -0.69,
+  "cambio_texto": "−$25.80 (−0.69%) vs cierre del viernes $3,729.80; bid $3,704.00, ask $3,706.00; rango del día $3,674.70–$3,748.60",
+  "usd_mxn": 19.9222,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-11",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2372.46,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Petróleo al alza por Medio Oriente",
+      "detalle": "El petróleo subió el lunes desde mínimos de cuatro meses tras nuevos ataques hutíes a Arabia Saudita, avivando el miedo a la inflación y las expectativas de alza de tasas; el oro spot bajaba 1.2% a $3,684.62 a las 10:52 GMT.",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/"
+    },
+    {
+      "titulo": "Fed dura y apuestas de alza en enero",
+      "detalle": "La Fed subió la semana pasada a 4.00–4.25% y señala más alzas; CME FedWatch da ~82.7% de probabilidad a una alza en enero de 2027. El mercado espera el PPI y las ventas al menudeo.",
+      "fuente": "FXStreet",
+      "url": "https://www.fxstreet.com/news/gold-declines-to-near-3-700-as-hawkish-fed-outlook-weighs-202612140207"
+    },
+    {
+      "titulo": "Dólar y rendimientos firmes; semana de bancos centrales",
+      "detalle": "El índice dólar subió 0.2% a 105.74 y el bono a 10 años de EE.UU. está en 4.90%. El BCE y el Banco de Inglaterra deciden el 17 de diciembre y el Banco de Japón el 18. Los bancos centrales llevan 7 meses seguidos como compradores netos.",
+      "fuente": "Invezz",
+      "url": "https://invezz.com/news/2026/12/14/gold-price-today-slips-0-8-as-key-central-banks-decisions-loom/"
+    }
+  ],
+  "lectura": "Mientras la Fed siga en tono duro, al oro le cuesta subir. Si piensan comprar, mejor en partes pequeñas y sin prisa, y ver qué sale el PPI del martes. No es asesoría financiera.",
+  "notion_url": null,
+  "notas": "WhatsApp a la familia: Buenos días 🌞 Así va el oro hoy, lunes 14 de diciembre:\n• Precio: US$3,704.00 la onza, −$25.80 (−0.69%) vs el cierre del viernes. En la madrugada bajó hasta unos $3,675.\n• En pesos: ~$2,372 por gramo (FIX de Banxico del 11 dic: 19.9222).\n• Qué lo mueve: el petróleo volvió a subir por nuevos ataques en Medio Oriente, y eso aviva el miedo a la inflación y a más alzas de tasas de la Fed (el mercado ve ~83% de probabilidad de otra en enero). El dólar sigue cerca de su máximo en 21 meses.\n• Esta semana: mañana martes sale la inflación al productor de EE.UU. (PPI). El jueves 17 deciden Banxico a la 1:00 PM y también los bancos centrales de Inglaterra y Europa; el viernes 18, Japón.\n• Mi lectura: mientras la Fed siga en tono duro, al oro le cuesta subir. Si piensan comprar, mejor en partes pequeñas y sin prisa, y ver qué sale el martes.\nNo es asesoría financiera 🙌\nVerificación del modelo: vence hoy la de 5 días con datos del 7 dic: baja a $3,776.53; real (Kitco) $3,704.00; error −$72.53 (−1.92%); dirección correcta (preliminar, falta confirmar con GC=F)."
+}
