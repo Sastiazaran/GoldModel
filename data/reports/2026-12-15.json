@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-15",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3700.3,
+  "precio_aproximado": null,
+  "precio_fuente": "Kitco bid, ~7:35 AM CDMX (8:35 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3664.9,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": 35.4,
+  "cambio_pct": 0.97,
+  "cambio_texto": "+$35.40 (+0.97%) vs cierre previo $3,664.90; bid $3,700.30, ask $3,702.30; rango $3,652.40–$3,713.30",
+  "usd_mxn": 19.8735,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-14",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2364.27,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Rendimientos a la baja",
+      "detalle": "El bono a 2 años de EE.UU. iba por su quinta sesión de baja; el spot subía casi 1% a $3,700.72 a las 8:52 GMT tras caer casi 2% el lunes; futuro de febrero +0.9% a $3,722.70.",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/world/india/gold-drifts-higher-us-inflation-data-radar-2026-12-15/"
+    },
+    {
+      "titulo": "PPI de noviembre: general −0.1%, subyacente +0.4%",
+      "detalle": "La demanda final bajó 0.1% (gasolina −15.6%), pero sin alimentos, energía ni comercio subió 0.4%; anual 5.7%. Mantiene apuestas de otra alza de la Fed y el oro recortó ganancias.",
+      "fuente": "BLS",
+      "url": "https://www.bls.gov/news.release/ppi.nr0.htm"
+    },
+    {
+      "titulo": "Dólar en máximo de un año; Australia vende oro",
+      "detalle": "El BCE y el BoE deberían subir tasas esta semana; el banco central de Australia vendió casi la mitad de sus reservas de oro.",
+      "fuente": "The Business Times (Reuters)",
+      "url": "https://www.businesstimes.com.sg/companies-markets/energy-commodities/gold-gains-1-us-yields-ease-ahead-inflation-data"
+    }
+  ],
+  "lectura": "Es un rebote, no un cambio de tendencia todavía. Mientras la Fed siga dura, si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/437f98ae111281cf9d29e79df7b03284",
+  "notas": "WhatsApp a la familia: Buenos días 🌞 Así va el oro hoy, martes 15 de diciembre:\n• Precio: US$3,700.30 la onza, +$35.40 (+0.97%) vs el cierre de ayer. Rebota después de caer casi 2% el lunes.\n• En pesos: ~$2,364 por gramo (FIX de Banxico del 14 dic: 19.8735).\n• Qué lo mueve: bajaron los rendimientos de los bonos de EE.UU., y eso le ayuda. Hoy salió la inflación al productor de noviembre: la general bajó 0.1% por la gasolina, pero la subyacente subió 0.4%, así que sigue viva la idea de otra alza de la Fed en enero y el oro recortó un poco. El dólar sigue cerca de su máximo en un año.\n• Esta semana: mañana miércoles, ventas minoristas de EE.UU. El jueves 17 decide Banxico a la 1:00 PM, junto con los bancos centrales de Europa e Inglaterra; el viernes 18, Japón.\n• Mi lectura: es un rebote, no un cambio de tendencia todavía. Mientras la Fed siga dura, si piensan comprar, mejor en partes pequeñas y sin prisa.\nNo es asesoría financiera 🙌"
+}
