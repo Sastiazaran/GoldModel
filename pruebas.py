@@ -505,6 +505,7 @@ def probar_reportes_de_octubre_no_inventan_huecos() -> None:
         "2026-12-11",
         "2026-12-14",
         "2026-12-15",
+        "2026-12-16",
     ]
     hoy = por_fecha["2026-10-28"]
     assert hoy["precio_usd_oz"] == 4047
@@ -1110,6 +1111,25 @@ def probar_reportes_de_octubre_no_inventan_huecos() -> None:
     assert "Buenos días" in hoy15["notas"]
     assert "US$3,700.30" in hoy15["notas"]
     assert "19.8735" in hoy15["notas"]
+    hoy16 = por_fecha["2026-12-16"]
+    assert hoy16["sesion"] == "con_registro"
+    assert hoy16["precio_usd_oz"] == 3640.20
+    assert hoy16["precio_aproximado"] is None
+    assert hoy16["cierre_previo_usd_oz"] == 3702.80
+    assert hoy16["cierre_previo_aproximado"] is None
+    assert hoy16["cambio_usd"] == -62.60
+    assert hoy16["cambio_pct"] == -1.69
+    assert hoy16["usd_mxn"] == 19.8737
+    assert hoy16["usd_mxn_fecha"] == "2026-12-15"
+    assert hoy16["mxn_por_gramo"] == 2325.92
+    assert hoy16["mxn_por_gramo_aproximado"] is True
+    assert hoy16["notion_url"] is None
+    assert hoy16["notas"] is None
+    assert hoy16["lectura"]
+    assert hoy16["drivers"][0]["url"].startswith("https://")
+    assert "3,634.00" in hoy16["cambio_texto"]
+    assert "3,706.80" in hoy16["cambio_texto"]
+    assert "3,642.20" in hoy16["cambio_texto"]
     for fecha in ("2026-10-24", "2026-10-25"):
         vacio = por_fecha[fecha]
         assert vacio["sesion"] == "sin_registro"

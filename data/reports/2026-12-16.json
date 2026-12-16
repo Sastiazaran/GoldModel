@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-16",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3640.20,
+  "precio_aproximado": null,
+  "precio_fuente": "Kitco bid, ~7:31 AM CDMX (8:31 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3702.80,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": -62.60,
+  "cambio_pct": -1.69,
+  "cambio_texto": "−$62.60 (−1.69%) vs cierre previo $3,702.80; bid $3,640.20, ask $3,642.20; rango $3,634.00–$3,706.80",
+  "usd_mxn": 19.8737,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-15",
+  "usd_mxn_fuente": "Banxico FIX",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+  "mxn_por_gramo": 2325.92,
+  "mxn_por_gramo_aproximado": true,
+  "drivers": [
+    {
+      "titulo": "Dólar firme e inflación terca",
+      "detalle": "Spot −0.9% a $3,671.50 a las 08:36 GMT; el dólar cerca de máximo de 21 meses; la inflación al productor sigue elevada en servicios.",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/"
+    },
+    {
+      "titulo": "Williams (Fed NY): más alzas probables en 2027",
+      "detalle": "Retrasó a 2029 su pronóstico de inflación al 2%; CME FedWatch ~81% de alza en enero.",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/"
+    },
+    {
+      "titulo": "Inflación del Reino Unido 3.6% antes del BoE",
+      "detalle": "Se espera que el BoE suba tasas el jueves.",
+      "fuente": "WSJ",
+      "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-data-firms-fed-rate-hike-case-79c62cb2"
+    }
+  ],
+  "lectura": "El oro sigue presionado mientras la Fed se mantenga dura. Si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.",
+  "notion_url": null,
+  "notas": null
+}
