@@ -1,5 +1,5 @@
 {
-  "generado_en": "2026-12-16T13:53:13Z",
+  "generado_en": "2026-12-17T13:57:48Z",
   "aviso": "No es asesoría financiera. El pronóstico a 5 y 20 días se compara con predecir que el precio no cambia. Si no le gana, la flecha es la cuenta, no una señal.",
   "grafica_desde": "2020-01-01",
   "reportes": [
@@ -1891,11 +1891,54 @@
       "lectura": "El oro sigue presionado mientras la Fed se mantenga dura. Si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.",
       "notion_url": null,
       "notas": null
+    },
+    {
+      "fecha": "2026-12-17",
+      "sesion": "con_registro",
+      "precio_usd_oz": 3684.1,
+      "precio_aproximado": null,
+      "precio_fuente": "Kitco bid, ~7:37 AM CDMX (8:37 AM NY)",
+      "precio_url": "https://www.kitco.com/charts/gold",
+      "cierre_previo_usd_oz": 3656.9,
+      "cierre_previo_aproximado": null,
+      "cambio_usd": 27.2,
+      "cambio_pct": 0.74,
+      "cambio_texto": "+$27.20 (+0.74%) vs cierre previo $3,656.90; bid $3,684.10; rango $3,652.80–$3,698.60",
+      "usd_mxn": 19.966,
+      "usd_mxn_tipo": "banxico_fix",
+      "usd_mxn_fecha": "2026-12-16",
+      "usd_mxn_fuente": "Banxico FIX",
+      "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+      "mxn_por_gramo": 2364.9,
+      "mxn_por_gramo_aproximado": true,
+      "drivers": [
+        {
+          "titulo": "Rebote desde mínimo de dos semanas",
+          "detalle": "Spot +0.6% a $3,679.89 a las 09:03 GMT; compras de oportunidad y el índice dólar −0.1% desde máximo de 21 meses.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/es/economia/GK5OJMKZTVKAHNVBG55BBGSXSM-2026-12-17/"
+        },
+        {
+          "titulo": "Fed dura y rendimientos al alza",
+          "detalle": "10 años +4 pb; CME FedWatch ~80% de alza en enero; Bowman: los datos guiarán, inflación al 2% prioritaria.",
+          "fuente": "Reuters",
+          "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/"
+        },
+        {
+          "titulo": "Bancos centrales hoy",
+          "detalle": "Se espera alza del BCE; Banxico decide a la 1:00 PM CDMX; BoE hoy y BoJ el viernes.",
+          "fuente": "ZAWYA / Reuters",
+          "url": "https://www.zawya.com/en/business/gold-gains-as-dollar-weakens-fed-rate-concerns-linger-3006700"
+        }
+      ],
+      "lectura": "Es un rebote, todavía no un cambio de tendencia. Si piensan comprar, mejor en partes y sin prisa. No es asesoría financiera.",
+      "notion_url": "https://app.notion.com/p/439f98ae1112814190a7e125ab4de70a",
+      "notas": null
     }
   ],
   "relato": {
     "titulo": "La historia del oro",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "intro": "Te la platico con los números de esta exportación. No está escrita a mano. Si falta un dato, se dice, y no se rellena.",
     "secciones": [
       {
@@ -1904,19 +1947,19 @@
         "kicker": "Dónde está",
         "titulo": "El precio, y cómo llegó hasta aquí",
         "parrafos": [
-          "Por la mañana del 16 de diciembre de 2026 el spot del log anda en 3,640.20 dólares. Es la lectura del reporte, no el cierre del futuro.",
-          "En pesos el log lo deja en 2,326 el gramo, con el dólar a 19.8737 (15 de diciembre de 2026).",
-          "Contra el cierre previo bajó 1.7%, unos 62.60 dólares.",
-          "El futuro GC=F cerró el 15 de diciembre de 2026 en 3,738.10 dólares.",
-          "En los últimos 20 días de mercado el futuro bajó 5.3%: de 3,864.20 dólares el 17 de noviembre de 2026 a 3,660.20 dólares el 16 de diciembre de 2026.",
-          "En 60 días de mercado bajó 16.4%, desde 4,376.40 dólares el 22 de septiembre de 2026.",
-          "En lo que va de 2026 el futuro bajó 15.7% frente al 31 de diciembre de 2025 (4,341.10 dólares).",
+          "Por la mañana del 17 de diciembre de 2026 el spot del log anda en 3,684.10 dólares. Es la lectura del reporte, no el cierre del futuro.",
+          "En pesos el log lo deja en 2,365 el gramo, con el dólar a 19.9660 (16 de diciembre de 2026).",
+          "Contra el cierre previo subió 0.7%, unos 27.20 dólares.",
+          "El futuro GC=F cerró el 17 de diciembre de 2026 en 3,702 dólares.",
+          "En los últimos 20 días de mercado el futuro bajó 1.1%: de 3,741.90 dólares el 18 de noviembre de 2026 a 3,702 dólares el 17 de diciembre de 2026.",
+          "En 60 días de mercado bajó 14.3%, desde 4,318.40 dólares el 23 de septiembre de 2026.",
+          "En lo que va de 2026 el futuro bajó 14.7% frente al 31 de diciembre de 2025 (4,341.10 dólares).",
           "En 2026, dentro de esta serie, el futuro tocó 5,318.40 dólares el 29 de enero de 2026 y 3,515.40 dólares el 20 de noviembre de 2026."
         ],
         "notas": [
           {
             "texto": "Cierre del futuro",
-            "valor": "3,738.10 dólares"
+            "valor": "3,702 dólares"
           }
         ],
         "enlaces": [],
@@ -1924,10 +1967,6 @@
           "tipo": "linea",
           "titulo": "Futuro, últimos días de mercado",
           "puntos": [
-            {
-              "fecha": "2026-09-23",
-              "valor": 4318.4
-            },
             {
               "fecha": "2026-09-24",
               "valor": 4298.0
@@ -2162,16 +2201,20 @@
             },
             {
               "fecha": "2026-12-16",
-              "valor": 3660.2
+              "valor": 3638.8
+            },
+            {
+              "fecha": "2026-12-17",
+              "valor": 3702.0
             }
           ],
           "marcas": [
             {
-              "fecha": "2026-09-23",
+              "fecha": "2026-09-24",
               "etiqueta": "inicio del tramo"
             },
             {
-              "fecha": "2026-12-16",
+              "fecha": "2026-12-17",
               "etiqueta": "último cierre"
             }
           ]
@@ -2186,7 +2229,7 @@
           "En los reportes de estos días: «Fed» sale en 7 días, la última el 8 de diciembre de 2026; «Peso mexicano» sale en 7 días, la última el 23 de noviembre de 2026; «Dólar y bonos» sale en 4 días, la última el 7 de diciembre de 2026.",
           "El día con más movimiento en el log fue el 3 de diciembre de 2026: subió 2.9%.",
           "El log lo escribió así: «+$106.20 (+2.90%) vs cierre $3,658.90; rango del día $3,637.40–$3,778.30».",
-          "La lectura del 16 de diciembre de 2026, tal como quedó en el log: «El oro sigue presionado mientras la Fed se mantenga dura. Si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.»."
+          "La lectura del 17 de diciembre de 2026, tal como quedó en el log: «Es un rebote, todavía no un cambio de tendencia. Si piensan comprar, mejor en partes y sin prisa. No es asesoría financiera.»."
         ],
         "notas": [],
         "enlaces": [
@@ -2379,6 +2422,10 @@
             {
               "etiqueta": "12-16",
               "valor": -1.69
+            },
+            {
+              "etiqueta": "12-17",
+              "valor": 0.74
             }
           ]
         }
@@ -2389,19 +2436,19 @@
         "kicker": "Qué dice la cuenta",
         "titulo": "El valor justo, y por qué queda hueco",
         "parrafos": [
-          "El cierre del futuro está en 3,738.10 dólares. El valor justo titular, armado solo con lo ya conocido, queda en 2,197.02 dólares. El precio está 70.1% por encima de esa cuenta.",
-          "Ese titular no es la recta de siempre. Suma el breakeven, las compras de bancos centrales, el índice GPR y una dummie desde el 24 de febrero de 2022. La recta base, también solo con el pasado, queda en 3,048.31 dólares. Se usa como titular porque su error fuera de muestra es menor, aunque hoy la brecha sea más ancha.",
+          "El cierre del futuro está en 3,702 dólares. El valor justo titular, armado solo con lo ya conocido, queda en 2,170.41 dólares. El precio está 70.6% por encima de esa cuenta.",
+          "Ese titular no es la recta de siempre. Suma el breakeven, las compras de bancos centrales, el índice GPR y una dummie desde el 24 de febrero de 2022. La recta base, también solo con el pasado, queda en 2,605.40 dólares. Se usa como titular porque su error fuera de muestra es menor, aunque hoy la brecha sea más ancha.",
           "Una brecha así de ancha puede durar. No es una orden de vender ni de comprar.",
-          "El modelo base no ve las compras de bancos centrales, el oro guardado en GLD y el riesgo geopolítico. En esta corrida sí entran, y alejan la brecha de cero en 6.7 puntos. Con esas series la brecha queda en +29.3%. El valor justo ampliado queda en 2,890.60 dólares. No explican el hueco: lo dejan más lejos."
+          "El modelo base no ve las compras de bancos centrales, el oro guardado en GLD y el riesgo geopolítico. En esta corrida sí entran, y acercan la brecha a cero en 7.7 puntos. Con esas series la brecha queda en +34.4%. El valor justo ampliado queda en 2,754.93 dólares. Cierran una parte. El resto del hueco sigue ahí."
         ],
         "notas": [
           {
             "texto": "Valor justo",
-            "valor": "2,197.02 dólares"
+            "valor": "2,170.41 dólares"
           },
           {
             "texto": "Valor justo ampliado",
-            "valor": "2,890.60 dólares"
+            "valor": "2,754.93 dólares"
           }
         ],
         "enlaces": [],
@@ -2411,15 +2458,15 @@
           "puntos": [
             {
               "etiqueta": "Cierre",
-              "valor": 3738.1
+              "valor": 3702.0
             },
             {
               "etiqueta": "Valor justo",
-              "valor": 2197.02
+              "valor": 2170.41
             },
             {
               "etiqueta": "Con lo que el base no ve",
-              "valor": 2890.6
+              "valor": 2754.93
             }
           ]
         }
@@ -2430,10 +2477,10 @@
         "kicker": "Cuánto creerle",
         "titulo": "A dónde apunta, y qué tan seguido le atina",
         "parrafos": [
-          "A 5 días de mercado la cuenta apunta a un cambio de cero: +0.00%, hacia 3,738.10 dólares. La banda de un error típico va de -2.3% a +2.3%. Esa banda incluye subida y bajada. La señal cabe en el error típico.",
-          "A 20 días de mercado la cuenta apunta a un cambio de cero: +0.00%, hacia 3,738.10 dólares. La banda de un error típico va de -4.7% a +4.9%. Esa banda incluye subida y bajada. La señal cabe en el error típico.",
-          "A 5 días, el error queda casi igual que el de no mover el precio (1.70% contra 1.70%). El R² contra cero es -0.003: no le gana a la idea de que el precio no cambia. La dirección coincidió el 43.0%. Siempre decir que sube habría acertado el 55.4%. Ya con el precio realizado, acertó 322 de 749 (43.0%).",
-          "A 20 días, el modelo se equivoca menos que asumir que el precio no cambia: 3.62% de error contra 3.69%. El R² contra cero es +0.001. La dirección coincidió el 45.7%. Siempre decir que sube habría acertado el 51.1%. Ya con el precio realizado, acertó 85 de 186 (45.7%)."
+          "A 5 días de mercado la cuenta apunta a un cambio de cero: +0.00%, hacia 3,702 dólares. La banda de un error típico va de -2.3% a +2.3%. Esa banda incluye subida y bajada. La señal cabe en el error típico.",
+          "A 20 días de mercado la cuenta apunta a un cambio de cero: +0.00%, hacia 3,702 dólares. La banda de un error típico va de -4.7% a +4.9%. Esa banda incluye subida y bajada. La señal cabe en el error típico.",
+          "A 5 días, el error queda casi igual que el de no mover el precio (1.70% contra 1.70%). El R² contra cero es -0.003: no le gana a la idea de que el precio no cambia. La dirección coincidió el 42.9%. Siempre decir que sube habría acertado el 55.3%. Ya con el precio realizado, acertó 322 de 750 (42.9%).",
+          "A 20 días, el modelo se equivoca menos que asumir que el precio no cambia: 3.61% de error contra 3.68%. El R² contra cero es +0.001. La dirección coincidió el 45.5%. Siempre decir que sube habría acertado el 50.8%. Ya con el precio realizado, acertó 85 de 187 (45.5%)."
         ],
         "notas": [],
         "enlaces": [],
@@ -2445,13 +2492,13 @@
               "etiqueta": "5 días",
               "modelo": 1.7,
               "base": 1.7,
-              "acierto": 0.43
+              "acierto": 0.429
             },
             {
               "etiqueta": "20 días",
-              "modelo": 3.62,
-              "base": 3.69,
-              "acierto": 0.457
+              "modelo": 3.61,
+              "base": 3.68,
+              "acierto": 0.455
             }
           ]
         }
@@ -2471,27 +2518,27 @@
     ]
   },
   "modelo": {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-17",
     "instrumento": "GC=F",
     "instrumento_nota": "Futuro continuo del COMEX (Yahoo Finance). No es el spot de Kitco del reporte de la mañana, y el nivel puede diferir cerca de un 1%.",
-    "precio_usd_oz": 3738.1,
-    "usd_mxn": 19.7982,
+    "precio_usd_oz": 3702.0,
+    "usd_mxn": 19.8697,
     "usd_mxn_nota": "Tipo de cambio del panel (Yahoo MXN=X, o el respaldo que haya usado la descarga), no el FIX de Banxico del reporte diario.",
-    "mxn_por_gramo": 2379.4,
-    "valor_justo_usd": 2197.02,
-    "brecha_pct": 70.14,
+    "mxn_por_gramo": 2364.93,
+    "valor_justo_usd": 2170.41,
+    "brecha_pct": 70.57,
     "valor_justo_modelo": "ols_nuevo",
-    "valor_justo_base_usd": 3048.31,
-    "brecha_base_pct": 22.63,
-    "valor_justo_muestra_usd": 3081.81,
-    "brecha_muestra_pct": 21.3,
-    "n": 5270,
+    "valor_justo_base_usd": 2605.4,
+    "brecha_base_pct": 42.09,
+    "valor_justo_muestra_usd": 2606.88,
+    "brecha_muestra_pct": 42.01,
+    "n": 5272,
     "inicio": "2006-01-03",
-    "fin": "2026-12-15",
+    "fin": "2026-12-17",
     "ampliado": {
-      "valor_justo_usd": 2890.6,
-      "brecha_pct": 29.32,
-      "cierre_abs_pp": -6.69,
+      "valor_justo_usd": 2754.93,
+      "brecha_pct": 34.38,
+      "cierre_abs_pp": 7.71,
       "variables": [
         "rendimiento_real_10",
         "log_dolar",
@@ -2506,27 +2553,27 @@
     "pronosticos": {
       "5": {
         "horizonte_dias_mercado": 5,
-        "fecha": "2026-12-15",
+        "fecha": "2026-12-17",
         "retorno_log": 0.0,
         "retorno_pct": 0.0,
         "direccion": "sin_cambio",
-        "nivel_objetivo_usd": 3738.1,
+        "nivel_objetivo_usd": 3702.0,
         "banda_baja_pct": -2.26,
         "banda_alta_pct": 2.31,
-        "sigma_log": 0.022863835787822067,
+        "sigma_log": 0.02285263929277142,
         "senal_debil": true,
         "modelo": "ridge"
       },
       "20": {
         "horizonte_dias_mercado": 20,
-        "fecha": "2026-12-15",
+        "fecha": "2026-12-17",
         "retorno_log": 0.0,
         "retorno_pct": 0.0,
         "direccion": "sin_cambio",
-        "nivel_objetivo_usd": 3738.1,
-        "banda_baja_pct": -4.66,
-        "banda_alta_pct": 4.89,
-        "sigma_log": 0.04770355714533272,
+        "nivel_objetivo_usd": 3702.0,
+        "banda_baja_pct": -4.65,
+        "banda_alta_pct": 4.87,
+        "sigma_log": 0.04758229492626299,
         "senal_debil": true,
         "modelo": "ridge"
       }
@@ -2534,27 +2581,27 @@
     "pronosticos_ridge": {
       "5": {
         "horizonte_dias_mercado": 5,
-        "fecha": "2026-12-15",
+        "fecha": "2026-12-17",
         "retorno_log": 0.0,
         "retorno_pct": 0.0,
         "direccion": "sin_cambio",
-        "nivel_objetivo_usd": 3738.1,
+        "nivel_objetivo_usd": 3702.0,
         "banda_baja_pct": -2.26,
         "banda_alta_pct": 2.31,
-        "sigma_log": 0.022863835787822067,
+        "sigma_log": 0.02285263929277142,
         "senal_debil": true,
         "modelo": "ridge"
       },
       "20": {
         "horizonte_dias_mercado": 20,
-        "fecha": "2026-12-15",
+        "fecha": "2026-12-17",
         "retorno_log": 0.0,
         "retorno_pct": 0.0,
         "direccion": "sin_cambio",
-        "nivel_objetivo_usd": 3738.1,
-        "banda_baja_pct": -4.66,
-        "banda_alta_pct": 4.89,
-        "sigma_log": 0.04770355714533272,
+        "nivel_objetivo_usd": 3702.0,
+        "banda_baja_pct": -4.65,
+        "banda_alta_pct": 4.87,
+        "sigma_log": 0.04758229492626299,
         "senal_debil": true,
         "modelo": "ridge"
       }
@@ -2563,56 +2610,56 @@
       "5": {
         "metricas": {
           "sin_solapar": {
-            "n": 750,
-            "r2_cero": -0.0031251010315154204,
-            "r2_media": 0.00029651185598567054,
-            "rmse": 0.022863835787822067,
-            "rmse_cero": 0.022828193407228015,
-            "rmse_media": 0.022867226241015077,
-            "acierto": 0.42990654205607476,
-            "acierto_siempre_alza": 0.5540720961281709,
-            "acierto_signo_media": 0.5540720961281709
+            "n": 751,
+            "r2_cero": -0.0031239952503412383,
+            "r2_media": 0.00040138935006850396,
+            "rmse": 0.02285263929277142,
+            "rmse_cero": 0.0228170269423891,
+            "rmse_media": 0.022857227076949944,
+            "acierto": 0.42933333333333334,
+            "acierto_siempre_alza": 0.5533333333333333,
+            "acierto_signo_media": 0.5533333333333333
           },
           "solapado": {
-            "n": 3750,
-            "r2_cero": 0.001984149616755859,
-            "r2_media": 0.005238319683079307,
-            "rmse": 0.023495559941727535,
-            "rmse_cero": 0.023518904039240653,
-            "rmse_media": 0.023557341398279925,
-            "acierto": 0.43085958355579285,
-            "acierto_siempre_alza": 0.5379071009076348,
-            "acierto_signo_media": 0.5379071009076348
+            "n": 3751,
+            "r2_cero": 0.0019835587648274755,
+            "r2_media": 0.005265630865393112,
+            "rmse": 0.02349593342108487,
+            "rmse_cero": 0.023519270927653792,
+            "rmse_media": 0.02355803925490745,
+            "acierto": 0.4307445956765412,
+            "acierto_siempre_alza": 0.5377635441686682,
+            "acierto_signo_media": 0.5377635441686682
           }
         },
         "errores": {
           "sin_solapar": {
-            "n": 750,
-            "mae": 0.017002008056716707,
-            "rmse": 0.022863835787822067,
-            "mae_pct": 1.7002008056716706,
-            "rmse_pct": 2.286383578782207,
-            "mae_cero": 0.01699079668929443,
-            "rmse_cero": 0.022828193407228015,
-            "mae_cero_pct": 1.699079668929443,
-            "rmse_cero_pct": 2.2828193407228015
+            "n": 751,
+            "mae": 0.01699503069738385,
+            "rmse": 0.02285263929277142,
+            "mae_pct": 1.699503069738385,
+            "rmse_pct": 2.285263929277142,
+            "mae_cero": 0.01698383425854669,
+            "rmse_cero": 0.0228170269423891,
+            "mae_cero_pct": 1.698383425854669,
+            "rmse_cero_pct": 2.28170269423891
           },
           "solapado": {
-            "n": 3750,
-            "mae": 0.017439690126473572,
-            "rmse": 0.023495559941727535,
-            "mae_pct": 1.7439690126473573,
-            "rmse_pct": 2.3495559941727535,
-            "mae_cero": 0.01749571494061128,
-            "rmse_cero": 0.023518904039240653,
-            "mae_cero_pct": 1.749571494061128,
-            "rmse_cero_pct": 2.3518904039240653
+            "n": 3751,
+            "mae": 0.017439739747394798,
+            "rmse": 0.02349593342108487,
+            "mae_pct": 1.7439739747394798,
+            "rmse_pct": 2.349593342108487,
+            "mae_cero": 0.017495749625564994,
+            "rmse_cero": 0.023519270927653792,
+            "mae_cero_pct": 1.7495749625564994,
+            "rmse_cero_pct": 2.3519270927653793
           }
         },
         "en_vivo": {
-          "n": 749,
+          "n": 750,
           "aciertos": 322,
-          "tasa": 0.42990654205607476,
+          "tasa": 0.42933333333333334,
           "serie": [
             {
               "fecha": "2012-01-11",
@@ -6358,21 +6405,14 @@
               "fecha": "2026-12-03",
               "n": 749,
               "tasa": 0.42990654205607476
+            },
+            {
+              "fecha": "2026-12-10",
+              "n": 750,
+              "tasa": 0.42933333333333334
             }
           ],
           "ultimos": [
-            {
-              "fecha": "2026-09-16",
-              "fecha_realizada": "2026-09-23",
-              "direccion": "alza",
-              "direccion_realizada": "baja",
-              "acierto": false,
-              "retorno_pronosticado": 0.004484919102212959,
-              "retorno_realizado": -0.01587464812437034,
-              "precio": 4387.5,
-              "nivel_objetivo": 4407.221774785401,
-              "precio_realizado": 4318.39990234375
-            },
             {
               "fecha": "2026-09-23",
               "fecha_realizada": "2026-09-30",
@@ -6504,6 +6544,18 @@
               "precio": 3770.89990234375,
               "nivel_objetivo": 3762.9928015303685,
               "precio_realizado": 3745.800048828125
+            },
+            {
+              "fecha": "2026-12-10",
+              "fecha_realizada": "2026-12-17",
+              "direccion": "sin_cambio",
+              "direccion_realizada": "baja",
+              "acierto": false,
+              "retorno_pronosticado": 0.0,
+              "retorno_realizado": -0.01176201119774234,
+              "precio": 3745.800048828125,
+              "nivel_objetivo": 3745.800048828125,
+              "precio_realizado": 3702.0
             }
           ]
         },
@@ -6514,56 +6566,56 @@
       "20": {
         "metricas": {
           "sin_solapar": {
-            "n": 186,
-            "r2_cero": 0.00146564093153978,
-            "r2_media": 0.018435394335793776,
-            "rmse": 0.04770355714533272,
-            "rmse_cero": 0.047738553762356584,
-            "rmse_media": 0.048149448789877924,
-            "acierto": 0.45698924731182794,
-            "acierto_siempre_alza": 0.510752688172043,
-            "acierto_signo_media": 0.510752688172043
+            "n": 187,
+            "r2_cero": 0.0014652436765857368,
+            "r2_media": 0.01887452694372116,
+            "rmse": 0.04758229492626299,
+            "rmse_cero": 0.04761719311008564,
+            "rmse_media": 0.04803779989964439,
+            "acierto": 0.45454545454545453,
+            "acierto_siempre_alza": 0.5080213903743316,
+            "acierto_signo_media": 0.5080213903743316
           },
           "solapado": {
-            "n": 3720,
-            "r2_cero": -0.007531549720511066,
-            "r2_media": 0.01141104967207296,
-            "rmse": 0.0447660350644629,
-            "rmse_cero": 0.04459840256234307,
-            "rmse_media": 0.04502365568927381,
-            "acierto": 0.4273803119956966,
-            "acierto_siempre_alza": 0.5201721355567509,
-            "acierto_signo_media": 0.5201721355567509
+            "n": 3721,
+            "r2_cero": -0.007530750373824002,
+            "r2_media": 0.011446042125020317,
+            "rmse": 0.044762377029276726,
+            "rmse_cero": 0.04459477591527955,
+            "rmse_media": 0.045020773395602,
+            "acierto": 0.4272653939230976,
+            "acierto_siempre_alza": 0.5200322667383706,
+            "acierto_signo_media": 0.5200322667383706
           }
         },
         "errores": {
           "sin_solapar": {
-            "n": 186,
-            "mae": 0.03619255648055128,
-            "rmse": 0.04770355714533272,
-            "mae_pct": 3.619255648055128,
-            "rmse_pct": 4.770355714533272,
-            "mae_cero": 0.03692335682869042,
-            "rmse_cero": 0.047738553762356584,
-            "mae_cero_pct": 3.692335682869042,
-            "rmse_cero_pct": 4.773855376235659
+            "n": 187,
+            "mae": 0.03605634101043225,
+            "rmse": 0.04758229492626299,
+            "mae_pct": 3.605634101043225,
+            "rmse_pct": 4.758229492626299,
+            "mae_cero": 0.036783233335319306,
+            "rmse_cero": 0.04761719311008564,
+            "mae_cero_pct": 3.6783233335319307,
+            "rmse_cero_pct": 4.761719311008564
           },
           "solapado": {
-            "n": 3720,
-            "mae": 0.034486291054931006,
-            "rmse": 0.0447660350644629,
-            "mae_pct": 3.448629105493101,
-            "rmse_pct": 4.47660350644629,
-            "mae_cero": 0.03456694298209544,
-            "rmse_cero": 0.04459840256234307,
-            "mae_cero_pct": 3.4566942982095443,
-            "rmse_cero_pct": 4.459840256234307
+            "n": 3721,
+            "mae": 0.03448147992338507,
+            "rmse": 0.044762377029276726,
+            "mae_pct": 3.448147992338507,
+            "rmse_pct": 4.476237702927673,
+            "mae_cero": 0.03456211017575048,
+            "rmse_cero": 0.04459477591527955,
+            "mae_cero_pct": 3.456211017575048,
+            "rmse_cero_pct": 4.459477591527955
           }
         },
         "en_vivo": {
-          "n": 186,
+          "n": 187,
           "aciertos": 85,
-          "tasa": 0.45698924731182794,
+          "tasa": 0.45454545454545453,
           "serie": [
             {
               "fecha": "2012-02-02",
@@ -7494,21 +7546,14 @@
               "fecha": "2026-10-21",
               "n": 186,
               "tasa": 0.45698924731182794
+            },
+            {
+              "fecha": "2026-11-18",
+              "n": 187,
+              "tasa": 0.45454545454545453
             }
           ],
           "ultimos": [
-            {
-              "fecha": "2025-12-04",
-              "fecha_realizada": "2026-01-05",
-              "direccion": "alza",
-              "direccion_realizada": "alza",
-              "acierto": true,
-              "retorno_pronosticado": 0.020833148036261802,
-              "retorno_realizado": 0.04797055181140131,
-              "precio": 4243.0,
-              "nivel_objetivo": 4332.322248314991,
-              "precio_realizado": 4451.5
-            },
             {
               "fecha": "2026-01-05",
               "fecha_realizada": "2026-02-03",
@@ -7640,6 +7685,18 @@
               "precio": 4150.0,
               "nivel_objetivo": 4158.501987672844,
               "precio_realizado": 3741.89990234375
+            },
+            {
+              "fecha": "2026-11-18",
+              "fecha_realizada": "2026-12-17",
+              "direccion": "sin_cambio",
+              "direccion_realizada": "baja",
+              "acierto": false,
+              "retorno_pronosticado": 0.0,
+              "retorno_realizado": -0.010720263568291699,
+              "precio": 3741.89990234375,
+              "nivel_objetivo": 3741.89990234375,
+              "precio_realizado": 3702.0
             }
           ]
         },
@@ -7673,25 +7730,25 @@
         "n_rmse": 226,
         "promovido": true,
         "titular": "ols_nuevo",
-        "fecha": "2026-12-15",
-        "valor_ols": 2197.0221266552867,
-        "brecha_ols_pct": 70.14394403697139,
-        "valor_kalman": 3768.5518894505212,
-        "brecha_kalman_pct": -0.8080502189585448,
-        "valor_markov": 2012.4518602367002,
-        "brecha_markov_pct": 81.87764008135679,
+        "fecha": "2026-12-17",
+        "valor_ols": 2170.409292312633,
+        "brecha_ols_pct": 70.56690703970463,
+        "valor_kalman": 3785.211787758405,
+        "brecha_kalman_pct": -2.1983390210163933,
+        "valor_markov": 2013.458253832103,
+        "brecha_markov_pct": 83.86276412506636,
         "markov_ajustes": 5,
         "markov_convergio": true,
         "vif": {
-          "rendimiento_real_10": 1.635687918589356,
-          "log_dolar": 5.8800862167567995,
-          "log_brent": 3.642404699053927,
-          "vix": 2.2691275473180417,
-          "cpi_anual": 2.5092091037498068,
-          "breakeven_10": 3.909914112180605,
-          "gpr": 1.3326880193100028,
-          "compras_bc_ton": 1.2474042098445788,
-          "post_feb2022": 5.284446805887764
+          "rendimiento_real_10": 1.6369871206322113,
+          "log_dolar": 5.889067311734025,
+          "log_brent": 3.6485898259628518,
+          "vix": 2.2690108092044197,
+          "cpi_anual": 2.509896547304452,
+          "breakeven_10": 3.910177601372495,
+          "gpr": 1.3310652260694755,
+          "compras_bc_ton": 1.2474475956354947,
+          "post_feb2022": 5.293515061203365
         },
         "nota": "La dummie vale 1 desde el 24 de febrero de 2022. El RMSE que decide el titular es el de la recta expansiva (mínimos cuadrados, solo con el pasado), una observación cada 20 sesiones. El Kalman se reporta aparte: su error de un paso persigue el precio y no compite."
       },
@@ -7702,14 +7759,14 @@
             "horizonte": 5,
             "modelo": "ridge",
             "n": 749,
-            "n_metrica": 750,
-            "rmse": 0.022863835787822067,
+            "n_metrica": 751,
+            "rmse": 0.02285263929277142,
             "rmse_mismas_fechas": 0.02353841060471101,
-            "rmse_cero": 0.022828193407228015,
-            "r2_cero": -0.0031251010315154204,
-            "r2_media": 0.00029651185598567054,
-            "acierto": 0.42990654205607476,
-            "acierto_siempre_alza": 0.5540720961281709,
+            "rmse_cero": 0.0228170269423891,
+            "r2_cero": -0.0031239952503412383,
+            "r2_media": 0.00040138935006850396,
+            "acierto": 0.42933333333333334,
+            "acierto_siempre_alza": 0.5533333333333333,
             "es_titular": true
           },
           {
@@ -7734,14 +7791,14 @@
             "horizonte": 20,
             "modelo": "ridge",
             "n": 185,
-            "n_metrica": 186,
-            "rmse": 0.04770355714533272,
+            "n_metrica": 187,
+            "rmse": 0.04758229492626299,
             "rmse_mismas_fechas": 0.04641090677891447,
-            "rmse_cero": 0.047738553762356584,
-            "r2_cero": 0.00146564093153978,
-            "r2_media": 0.018435394335793776,
-            "acierto": 0.45698924731182794,
-            "acierto_siempre_alza": 0.510752688172043,
+            "rmse_cero": 0.04761719311008564,
+            "r2_cero": 0.0014652436765857368,
+            "r2_media": 0.01887452694372116,
+            "acierto": 0.45454545454545453,
+            "acierto_siempre_alza": 0.5080213903743316,
             "es_titular": true
           },
           {
@@ -7767,21 +7824,21 @@
           "5": {
             "ridge_vs_cero": {
               "solapado": {
-                "n": 3750,
-                "media_diferencial": -1.0975102316984759e-06,
-                "estadistico": -0.2289696802934466,
-                "estadistico_sin_correccion": -0.22924477606490407,
-                "p": 0.8189049709764897,
+                "n": 3751,
+                "media_diferencial": -1.0972176403277218e-06,
+                "estadistico": -0.22896975153530374,
+                "estadistico_sin_correccion": -0.22924477396438156,
+                "p": 0.8189049122781296,
                 "modelo_mejor": true,
                 "rezagos": 4,
                 "perdida": "se"
               },
               "sin_solapar": {
-                "n": 750,
-                "media_diferencial": 1.6285726946845617e-06,
-                "estadistico": 0.29080162577820917,
-                "estadistico_sin_correccion": 0.292557033383623,
-                "p": 0.7712835445338532,
+                "n": 751,
+                "media_diferencial": 1.626404155810148e-06,
+                "estadistico": 0.2908039411978085,
+                "estadistico_sin_correccion": 0.2925570111556232,
+                "p": 0.771281666951345,
                 "modelo_mejor": false,
                 "rezagos": 0,
                 "perdida": "se"
@@ -7790,11 +7847,11 @@
             },
             "nuevo_vs_cero": {
               "solapado": {
-                "n": 3744,
-                "media_diferencial": 2.9605534425247412e-05,
-                "estadistico": 2.7934130050838455,
-                "estadistico_sin_correccion": 2.796774537911887,
-                "p": 0.005242022589016865,
+                "n": 3745,
+                "media_diferencial": 2.9711450748341593e-05,
+                "estadistico": 2.803457138597492,
+                "estadistico_sin_correccion": 2.806829856395195,
+                "p": 0.005081828841240821,
                 "modelo_mejor": false,
                 "rezagos": 4,
                 "perdida": "se"
@@ -7813,11 +7870,11 @@
             },
             "nuevo_vs_ridge": {
               "solapado": {
-                "n": 3744,
-                "media_diferencial": 3.060563362178542e-05,
-                "estadistico": 2.9888321427962383,
-                "estadistico_sin_correccion": 2.9924288387904325,
-                "p": 0.002818664358496401,
+                "n": 3745,
+                "media_diferencial": 3.0711282895694945e-05,
+                "estadistico": 2.9991528070446707,
+                "estadistico_sin_correccion": 3.0027609578207555,
+                "p": 0.002725132854664587,
                 "modelo_mejor": false,
                 "rezagos": 4,
                 "perdida": "se"
@@ -7838,21 +7895,21 @@
           "20": {
             "ridge_vs_cero": {
               "solapado": {
-                "n": 3720,
-                "media_diferencial": 1.4980384279913131e-05,
-                "estadistico": 0.21890835809760323,
-                "estadistico_sin_correccion": 0.22006191043280734,
-                "p": 0.8267334477852835,
+                "n": 3721,
+                "media_diferencial": 1.497635837712358e-05,
+                "estadistico": 0.2189088417978834,
+                "estadistico_sin_correccion": 0.22006208503618568,
+                "p": 0.8267330677843396,
                 "modelo_mejor": false,
                 "rezagos": 19,
                 "perdida": "se"
               },
               "sin_solapar": {
-                "n": 186,
-                "media_diferencial": -3.340151003386446e-06,
-                "estadistico": -0.036221748947129095,
-                "estadistico_sin_correccion": -0.040464118214424194,
-                "p": 0.9711445983035152,
+                "n": 187,
+                "media_diferencial": -3.322289233314861e-06,
+                "estadistico": -0.03624443553057239,
+                "estadistico_sin_correccion": -0.04046411726201039,
+                "p": 0.9711263234429353,
                 "modelo_mejor": true,
                 "rezagos": 0,
                 "perdida": "se"
@@ -7861,11 +7918,11 @@
             },
             "nuevo_vs_cero": {
               "solapado": {
-                "n": 3699,
-                "media_diferencial": 0.00037286127382509627,
-                "estadistico": 3.3087067357506235,
-                "estadistico_sin_correccion": 3.32624169820374,
-                "p": 0.0009462510839160156,
+                "n": 3700,
+                "media_diferencial": 0.00037304220815906954,
+                "estadistico": 3.3107861521326063,
+                "estadistico_sin_correccion": 3.328327367458194,
+                "p": 0.000939266267825272,
                 "modelo_mejor": false,
                 "rezagos": 19,
                 "perdida": "se"
@@ -7884,11 +7941,11 @@
             },
             "nuevo_vs_ridge": {
               "solapado": {
-                "n": 3699,
-                "media_diferencial": 0.0003515000713455725,
-                "estadistico": 2.9679453495941637,
-                "estadistico_sin_correccion": 2.983674398562364,
-                "p": 0.003017203817967081,
+                "n": 3700,
+                "media_diferencial": 0.0003516867789775132,
+                "estadistico": 2.970010469440464,
+                "estadistico_sin_correccion": 2.9857461862067516,
+                "p": 0.0029970381333374115,
                 "modelo_mejor": false,
                 "rezagos": 19,
                 "perdida": "se"
@@ -7914,10 +7971,10 @@
       },
       "clasificacion": {
         "5": {
-          "fecha": "2026-12-15",
+          "fecha": "2026-12-17",
           "prob_up": 0.4033412887828162,
-          "prob_plano": 0.3037020333096877,
-          "prob_baja": 0.292956677907496,
+          "prob_plano": 0.30522191166133444,
+          "prob_baja": 0.2914367995558492,
           "modelo": "bosque",
           "metricas": {
             "elegido": {
@@ -8127,10 +8184,10 @@
           }
         },
         "20": {
-          "fecha": "2026-12-15",
+          "fecha": "2026-12-17",
           "prob_up": 0.26382978723404255,
-          "prob_plano": 0.501714044797532,
-          "prob_baja": 0.23445616796842553,
+          "prob_plano": 0.4444311193953929,
+          "prob_baja": 0.29173909337056464,
           "modelo": "lightgbm",
           "metricas": {
             "elegido": {
@@ -8342,22 +8399,22 @@
       },
       "intervalos": {
         "5": {
-          "fecha": "2026-12-15",
+          "fecha": "2026-12-17",
           "nivel": 0.8,
           "metodo": "lightgbm_cuantil_mapie",
-          "retorno_mediana": 0.0047642642101600385,
-          "retorno_bajo": -0.02730451715646685,
-          "retorno_alto": 0.03918071532272132,
-          "nivel_bajo_usd": 3637.41392838348,
-          "nivel_alto_usd": 3887.4686081421255,
+          "retorno_mediana": 0.005239530324480496,
+          "retorno_bajo": -0.030673083173664177,
+          "retorno_alto": 0.034634891386881986,
+          "nivel_bajo_usd": 3590.1720673574905,
+          "nivel_alto_usd": 3832.4646406533343,
           "cobertura": {
             "sin_solapar": {
               "n": 749,
               "cobertura": 0.7863818424566088
             },
             "solapado": {
-              "n": 3744,
-              "cobertura": 0.7911324786324786
+              "n": 3745,
+              "cobertura": 0.7911882510013352
             }
           },
           "indice_max_entreno": 4341,
@@ -8366,34 +8423,34 @@
             "metodo": "garch11",
             "cobertura": {
               "sin_solapar": {
-                "n": 1003,
-                "cobertura": 0.8225324027916251
+                "n": 1004,
+                "cobertura": 0.8227091633466136
               },
               "solapado": {
-                "n": 5015,
-                "cobertura": 0.8159521435692921
+                "n": 5016,
+                "cobertura": 0.8159888357256778
               }
             },
             "nivel": 0.8
           }
         },
         "20": {
-          "fecha": "2026-12-15",
+          "fecha": "2026-12-17",
           "nivel": 0.8,
           "metodo": "lightgbm_cuantil_mapie",
-          "retorno_mediana": 0.008790104018556958,
-          "retorno_bajo": -0.044648166416906464,
+          "retorno_mediana": 0.014480728419069519,
+          "retorno_bajo": -0.04369495218014773,
           "retorno_alto": 0.08537636557945942,
-          "nivel_bajo_usd": 3574.8718189254423,
-          "nivel_alto_usd": 4071.2653691817804,
+          "nivel_bajo_usd": 3543.7243911024757,
+          "nivel_alto_usd": 4031.947781751706,
           "cobertura": {
             "sin_solapar": {
               "n": 185,
               "cobertura": 0.7567567567567568
             },
             "solapado": {
-              "n": 3699,
-              "cobertura": 0.7585834009191673
+              "n": 3700,
+              "cobertura": 0.7586486486486487
             }
           },
           "indice_max_entreno": 4294,
@@ -8402,12 +8459,12 @@
             "metodo": "garch11",
             "cobertura": {
               "sin_solapar": {
-                "n": 250,
-                "cobertura": 0.776
+                "n": 251,
+                "cobertura": 0.7768924302788844
               },
               "solapado": {
-                "n": 5000,
-                "cobertura": 0.8044
+                "n": 5001,
+                "cobertura": 0.8044391121775645
               }
             },
             "nivel": 0.8
@@ -8416,7 +8473,7 @@
       },
       "regimen": {
         "disponible": true,
-        "fecha": "2026-12-15",
+        "fecha": "2026-12-17",
         "id": 0,
         "nombre": "Tasas reales altas",
         "nombres": [
@@ -8425,19 +8482,58 @@
           "Oro al alza"
         ],
         "probabilidades": [
-          0.9993020573805368,
-          0.00039219622571130407,
-          0.0003057463937519434
+          0.9982981671265736,
+          0.0009489793191598736,
+          0.0007528535542665449
         ],
         "metodo": "hmm_filtrado",
-        "ari_kmeans": 0.01786297073514966,
-        "ari_gmm": 0.003080790490961632,
+        "ari_kmeans": 0.017744041523115272,
+        "ari_gmm": 0.0030401654085924984,
         "nota": "El estado de hoy sale del filtro del HMM, con parámetros estimados antes de hoy. No es el suavizado, que usaría el futuro. K-means y la mezcla gaussiana se estiman igual, solo con el pasado; el ARI dice cuánto coinciden las etiquetas, no cuál acierta."
       },
       "analogos": {
-        "disponible": false,
-        "periodos": [],
-        "nota": "La ventana reciente tiene huecos."
+        "disponible": true,
+        "ventana": 60,
+        "reciente_desde": "2026-09-24",
+        "reciente_hasta": "2026-12-17",
+        "periodos": [
+          {
+            "desde": "2018-05-02",
+            "hasta": "2018-07-26",
+            "distancia": 0.8289609183012834,
+            "retorno_20": -0.03175663619566674,
+            "retorno_60": 0.0
+          },
+          {
+            "desde": "2022-05-05",
+            "hasta": "2022-08-01",
+            "distancia": 0.9917411476154514,
+            "retorno_20": -0.021485533363661026,
+            "retorno_60": -0.07531779341242473
+          },
+          {
+            "desde": "2015-11-02",
+            "hasta": "2016-01-28",
+            "distancia": 1.016147162118397,
+            "retorno_20": 0.08929459602288094,
+            "retorno_60": 0.10483155395884469
+          },
+          {
+            "desde": "2023-08-08",
+            "hasta": "2023-10-31",
+            "distancia": 1.0512326819686724,
+            "retorno_20": 0.02265667179524492,
+            "retorno_60": 0.011466871801979549
+          },
+          {
+            "desde": "2007-06-11",
+            "hasta": "2007-09-04",
+            "distancia": 1.0673394141251191,
+            "retorno_20": 0.06700798021668912,
+            "retorno_60": 0.15897416228319905
+          }
+        ],
+        "nota": "La distancia es la raíz del error cuadrático medio entre puntajes. El retorno posterior es historia de ese análogo, no un pronóstico."
       },
       "dca": {
         "disponible": true,
@@ -29432,10 +29528,10 @@
       {
         "fecha": "2026-12-09",
         "precio": 3801.8,
-        "valor_justo": 2185.09,
-        "valor_ampliado": 2995.42,
-        "valor_nuevo": 3657.22,
-        "valor_base": 2784.58,
+        "valor_justo": 2159.09,
+        "valor_ampliado": 2939.2,
+        "valor_nuevo": 3678.11,
+        "valor_base": 2629.69,
         "pronostico_20": 4042.55,
         "intervalo_bajo": 3887.31,
         "intervalo_alto": 4463.82,
@@ -29444,10 +29540,10 @@
       {
         "fecha": "2026-12-10",
         "precio": 3745.8,
-        "valor_justo": 2298.27,
-        "valor_ampliado": 3167.12,
-        "valor_nuevo": 3835.69,
-        "valor_base": 3106.4,
+        "valor_justo": 2246.35,
+        "valor_ampliado": 3054.6,
+        "valor_nuevo": 3873.95,
+        "valor_base": 2784.91,
         "pronostico_20": 4012.8,
         "intervalo_bajo": 3839.17,
         "intervalo_alto": 4444.04,
@@ -29456,10 +29552,10 @@
       {
         "fecha": "2026-12-11",
         "precio": 3743.7,
-        "valor_justo": 2298.14,
-        "valor_ampliado": 3257.47,
-        "valor_nuevo": 3699.01,
-        "valor_base": 2973.7,
+        "valor_justo": 2211.95,
+        "valor_ampliado": 3066.23,
+        "valor_nuevo": 3753.73,
+        "valor_base": 2477.06,
         "pronostico_20": 3898.36,
         "intervalo_bajo": 3822.46,
         "intervalo_alto": 4333.65,
@@ -29468,10 +29564,10 @@
       {
         "fecha": "2026-12-14",
         "precio": 3689.6,
-        "valor_justo": 2199.58,
-        "valor_ampliado": 2918.61,
-        "valor_nuevo": 3769.66,
-        "valor_base": 3074.47,
+        "valor_justo": 2116.62,
+        "valor_ampliado": 2746.29,
+        "valor_nuevo": 3827.04,
+        "valor_base": 2558.28,
         "pronostico_20": 3886.3,
         "intervalo_bajo": 3796.26,
         "intervalo_alto": 4276.14,
@@ -29480,10 +29576,10 @@
       {
         "fecha": "2026-12-15",
         "precio": 3738.1,
-        "valor_justo": 2197.02,
-        "valor_ampliado": 2890.6,
-        "valor_nuevo": 3768.55,
-        "valor_base": 3048.31,
+        "valor_justo": 2121.18,
+        "valor_ampliado": 2699.55,
+        "valor_nuevo": 3854.57,
+        "valor_base": 2535.84,
         "pronostico_20": 3853.0,
         "intervalo_bajo": 3763.74,
         "intervalo_alto": 4304.11,
@@ -29491,15 +29587,27 @@
       },
       {
         "fecha": "2026-12-16",
-        "precio": 3660.2,
-        "valor_justo": null,
-        "valor_ampliado": null,
-        "valor_nuevo": null,
-        "valor_base": null,
+        "precio": 3638.8,
+        "valor_justo": 2121.66,
+        "valor_ampliado": 2754.47,
+        "valor_nuevo": 3781.56,
+        "valor_base": 2619.87,
         "pronostico_20": 3864.2,
         "intervalo_bajo": 3774.68,
         "intervalo_alto": 4249.85,
-        "regimen": null
+        "regimen": 0
+      },
+      {
+        "fecha": "2026-12-17",
+        "precio": 3702.0,
+        "valor_justo": 2170.41,
+        "valor_ampliado": 2754.93,
+        "valor_nuevo": 3785.21,
+        "valor_base": 2605.4,
+        "pronostico_20": 3741.9,
+        "intervalo_bajo": 3655.21,
+        "intervalo_alto": 4161.82,
+        "regimen": 0
       }
     ],
     "fuentes": [
@@ -29507,25 +29615,25 @@
         "serie": "oro_usd",
         "etiqueta": "Yahoo Finance GC=F (futuro COMEX)",
         "url": "https://finance.yahoo.com/quote/GC=F",
-        "ultimo_dato": "2026-12-16"
+        "ultimo_dato": "2026-12-17"
       },
       {
         "serie": "dolar_index",
         "etiqueta": "Yahoo Finance DX-Y.NYB (índice dólar ICE)",
         "url": "https://finance.yahoo.com/quote/DX-Y.NYB",
-        "ultimo_dato": "2026-12-16"
+        "ultimo_dato": "2026-12-17"
       },
       {
         "serie": "rendimiento_real_10",
         "etiqueta": "FRED DFII10",
         "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/",
-        "ultimo_dato": "2026-12-14"
+        "ultimo_dato": "2026-12-15"
       },
       {
         "serie": "usd_mxn",
         "etiqueta": "Yahoo Finance MXN=X (pesos por dólar)",
         "url": "https://finance.yahoo.com/quote/MXN=X",
-        "ultimo_dato": "2026-12-16"
+        "ultimo_dato": "2026-12-17"
       }
     ],
     "avisos": [

@@ -1887,5 +1887,48 @@
     "lectura": "El oro sigue presionado mientras la Fed se mantenga dura. Si piensan comprar, mejor en partes pequeñas y sin prisa. No es asesoría financiera.",
     "notion_url": null,
     "notas": null
+  },
+  {
+    "fecha": "2026-12-17",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3684.1,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid, ~7:37 AM CDMX (8:37 AM NY)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3656.9,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": 27.2,
+    "cambio_pct": 0.74,
+    "cambio_texto": "+$27.20 (+0.74%) vs cierre previo $3,656.90; bid $3,684.10; rango $3,652.80–$3,698.60",
+    "usd_mxn": 19.966,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-16",
+    "usd_mxn_fuente": "Banxico FIX",
+    "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+    "mxn_por_gramo": 2364.9,
+    "mxn_por_gramo_aproximado": true,
+    "drivers": [
+      {
+        "titulo": "Rebote desde mínimo de dos semanas",
+        "detalle": "Spot +0.6% a $3,679.89 a las 09:03 GMT; compras de oportunidad y el índice dólar −0.1% desde máximo de 21 meses.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/es/economia/GK5OJMKZTVKAHNVBG55BBGSXSM-2026-12-17/"
+      },
+      {
+        "titulo": "Fed dura y rendimientos al alza",
+        "detalle": "10 años +4 pb; CME FedWatch ~80% de alza en enero; Bowman: los datos guiarán, inflación al 2% prioritaria.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/world/india/gold-rebounds-two-week-low-markets-assess-fed-rate-outlook-2026-12-17/"
+      },
+      {
+        "titulo": "Bancos centrales hoy",
+        "detalle": "Se espera alza del BCE; Banxico decide a la 1:00 PM CDMX; BoE hoy y BoJ el viernes.",
+        "fuente": "ZAWYA / Reuters",
+        "url": "https://www.zawya.com/en/business/gold-gains-as-dollar-weakens-fed-rate-concerns-linger-3006700"
+      }
+    ],
+    "lectura": "Es un rebote, todavía no un cambio de tendencia. Si piensan comprar, mejor en partes y sin prisa. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/439f98ae1112814190a7e125ab4de70a",
+    "notas": null
   }
 ]
