@@ -1930,5 +1930,48 @@
     "lectura": "Es un rebote, todavía no un cambio de tendencia. Si piensan comprar, mejor en partes y sin prisa. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/439f98ae1112814190a7e125ab4de70a",
     "notas": null
+  },
+  {
+    "fecha": "2026-12-18",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3638.3,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid, ~7:39 AM CDMX (8:39 AM NY)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3693.5,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": -55.2,
+    "cambio_pct": -1.49,
+    "cambio_texto": "−$55.20 (−1.49%) vs cierre previo $3,693.50; bid $3,638.30; rango $3,634.00–$3,713.30",
+    "usd_mxn": 19.9257,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-17",
+    "usd_mxn_fuente": "Banxico FIX",
+    "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/tipCamMIAction.do",
+    "mxn_por_gramo": 2330.79,
+    "mxn_por_gramo_aproximado": true,
+    "drivers": [
+      {
+        "titulo": "Fed dura y dólar en racha",
+        "detalle": "Austan Goolsbee (Fed de Chicago) advirtió sobre inflación persistente; CME FedWatch marca ~85% de probabilidad de alza en enero y el dólar va por su racha más larga en más de tres años.",
+        "fuente": "CNBC / Reuters",
+        "url": "https://www.cnbc.com/2026/12/18/gold-price-today-federal-reserve-metals.html"
+      },
+      {
+        "titulo": "Alzas del BoJ y BCE; tasas reales al alza",
+        "detalle": "El Banco de Japón subió su tasa a 1.50% (máximo en 31 años, 7–2), el BCE subió depósito a 2.75%, el BoE mantuvo en 4.00% y el rendimiento real a 10 años en EE. UU. subió a 2.86%.",
+        "fuente": "FX Recap",
+        "url": "https://fxrecap.com/forex-news/gold/gold-holds-3673-yen-after-boj-ecb-hikes"
+      },
+      {
+        "titulo": "Banxico mantiene tasa en 6.25%",
+        "detalle": "En su última decisión de 2026 (17 dic), Banxico dejó la tasa objetivo sin cambio en 6.25%. Próximo catalizador: PCE de EE. UU. el miércoles 23 de diciembre.",
+        "fuente": "La Razón",
+        "url": "https://www.razon.com.mx/negocios/2026/12/17/banxico-en-su-ultima-decision-del-2026-mantiene-en-625-tasa-de-interes/"
+      }
+    ],
+    "lectura": "Sesgo bajista por dólar fuerte y tasas al alza; si piensan comprar, mejor poco a poco y sin prisa. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/43af98ae111281ea8b13d2c5ee525272",
+    "notas": null
   }
 ]
