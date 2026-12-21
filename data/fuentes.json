@@ -12,32 +12,24 @@
       "etiqueta": "Yahoo Finance DX-Y.NYB (índice dólar ICE)",
       "url": "https://finance.yahoo.com/quote/DX-Y.NYB"
     },
-    "dolar_amplio": {
-      "etiqueta": "FRED DTWEXBGS",
-      "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
-    },
     "rendimiento_real_10": {
       "etiqueta": "FRED DFII10",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     },
     "rendimiento_nominal_10": {
-      "etiqueta": "FRED DGS10",
+      "etiqueta": "Tesoro de EE.UU., nominal 10 años",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     },
     "rendimiento_nominal_2": {
-      "etiqueta": "FRED DGS2",
+      "etiqueta": "Tesoro de EE.UU., nominal 2 años",
       "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     },
-    "breakeven_10": {
-      "etiqueta": "FRED T10YIE",
-      "url": "https://fred.stlouisfed.org/series/T10YIE"
-    },
     "fed_funds": {
-      "etiqueta": "FRED DFF",
+      "etiqueta": "Fed de Nueva York, EFFR",
       "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
     },
     "vix": {
-      "etiqueta": "FRED VIXCLS",
+      "etiqueta": "CBOE VIX History",
       "url": "https://www.cboe.com/tradable_products/vix/"
     },
     "gvz": {
@@ -45,8 +37,8 @@
       "url": "https://www.cboe.com/us/indices/dashboard/gvz/"
     },
     "brent": {
-      "etiqueta": "FRED DCOILBRENTEU (Brent spot)",
-      "url": "https://fred.stlouisfed.org/series/DCOILBRENTEU"
+      "etiqueta": "Yahoo Finance BZ=F (futuro Brent)",
+      "url": "https://finance.yahoo.com/quote/BZ=F"
     },
     "sp500": {
       "etiqueta": "Yahoo Finance ^GSPC",
@@ -85,36 +77,39 @@
       "url": "https://fsapi.gold.org/api/cbd/v11/charts/getPage"
     },
     "cpi": {
-      "etiqueta": "FRED CPIAUCSL",
-      "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+      "etiqueta": "BLS CUSR0000SA0 (IPC-U ajustado; equivalente a FRED CPIAUCSL)",
+      "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+    },
+    "breakeven_10": {
+      "etiqueta": "Nominal 10 años menos real 10 años (aproxima a T10YIE)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
     }
   },
   "fechas": {
-    "oro_usd": "2026-12-18",
-    "gld": "2026-12-17",
-    "dolar_index": "2026-12-18",
-    "dolar_amplio": "2026-12-11",
-    "rendimiento_real_10": "2026-12-16",
-    "rendimiento_nominal_10": "2026-12-16",
-    "rendimiento_nominal_2": "2026-12-16",
-    "breakeven_10": "2026-12-17",
-    "fed_funds": "2026-12-16",
-    "vix": "2026-12-16",
-    "gvz": "2026-12-17",
-    "brent": "2026-12-15",
-    "sp500": "2026-12-17",
-    "plata": "2026-12-18",
-    "usd_mxn": "2026-12-18",
+    "oro_usd": "2026-12-21",
+    "gld": "2026-12-18",
+    "dolar_index": "2026-12-21",
+    "rendimiento_real_10": "2026-12-17",
+    "rendimiento_nominal_10": "2026-12-18",
+    "rendimiento_nominal_2": "2026-12-18",
+    "fed_funds": "2026-12-17",
+    "vix": "2026-12-18",
+    "gvz": "2026-12-18",
+    "brent": "2026-12-21",
+    "sp500": "2026-12-18",
+    "plata": "2026-12-21",
+    "usd_mxn": "2026-12-21",
     "usd_mxn_fred": "2026-12-11",
-    "tnx_yahoo": "2026-12-18",
+    "tnx_yahoo": "2026-12-21",
     "cpi_mes": "2026-11-01",
     "cpi_fecha_publicacion": "2026-12-15",
     "gpr": "2026-12-14",
-    "gld_toneladas": "2026-12-18",
-    "cot_neto": "2026-12-17",
+    "gld_toneladas": "2026-12-21",
+    "cot_neto": "2026-12-21",
     "compras_bc_ton": "2026-10-31"
   },
   "avisos": [
+    "No pude refrescar el IPC (['Request could not be serviced, as the daily threshold for total number of requests allocated to the user with registration key  has been reached.']). Uso la copia guardada.",
     "El Excel trimestral del World Gold Council no se pudo bajar (respuesta 403). Uso la API pública del mismo sitio."
   ]
 }

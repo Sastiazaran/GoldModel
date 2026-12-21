@@ -1973,5 +1973,48 @@
     "lectura": "Sesgo bajista por dólar fuerte y tasas al alza; si piensan comprar, mejor poco a poco y sin prisa. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/43af98ae111281ea8b13d2c5ee525272",
     "notas": null
+  },
+  {
+    "fecha": "2026-12-21",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3636,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid, ~7:35 AM CDMX (8:35 AM NY)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3656.9,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": -20.9,
+    "cambio_pct": -0.57,
+    "cambio_texto": "−$20.90 (−0.57%) vs cierre previo $3,656.90; bid $3,636.00; rango $3,633.20–$3,689.30",
+    "usd_mxn": 20.0927,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-18",
+    "usd_mxn_fuente": "Banxico FIX / DOF (publicado 21 dic 2026)",
+    "usd_mxn_url": "https://dolardof.com/",
+    "mxn_por_gramo": 2348.84,
+    "mxn_por_gramo_aproximado": true,
+    "drivers": [
+      {
+        "titulo": "Fed firme en tasas y expectativas para enero",
+        "detalle": "John Williams (Fed de Nueva York) señaló el viernes que las presiones inflacionarias, impulsadas también por la demanda ligada a IA, apuntan a política monetaria más restrictiva; CME FedWatch marca ~83–84% de probabilidad de alza de 25 pb en enero.",
+        "fuente": "CNBC / FXStreet",
+        "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html"
+      },
+      {
+        "titulo": "Dólar cerca de máximos de 21 meses y bonos a 10 años en ~4.98%",
+        "detalle": "El dólar cedió 0.1% hoy pero sigue cerca de máximos de 21 meses, y el rendimiento del Tesoro a 10 años se mantiene en 4.981%, pesando sobre el oro tras caer casi 2% la semana pasada.",
+        "fuente": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
+      },
+      {
+        "titulo": "Semana corta de Navidad a la espera del PCE",
+        "detalle": "El miércoles 23 de diciembre a las 7:30 AM CDMX sale la inflación PCE de noviembre en EE. UU. (consenso Dow Jones: ~0% mensual, +3.7% anual), principal catalizador de la semana.",
+        "fuente": "CNBC / Calendario",
+        "url": "https://www.cnbc.com/2026/12/21/gold-price-today-metals-federal-reserve.html"
+      }
+    ],
+    "lectura": "Presión por tasas altas y dólar cerca de máximos; cautela en semana corta antes del PCE del miércoles. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/43df98ae111281bf91e1c2d9efcc4693?pvs=204",
+    "notas": "Tipo de cambio DOF publicado el 21 dic 2026 ($20.0927 MXN/USD, basado en FIX del 18 dic)."
   }
 ]
