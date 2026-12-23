@@ -2059,5 +2059,48 @@
     "lectura": "Rompe debajo de $3,600 presionado por tasas arriba de 5% y petróleo al alza; esperar el PCE de mañana antes de moverse. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/43ef98ae111281acb328d4c8cd2d453f?pvs=204",
     "notas": "Tipo de cambio DOF publicado el 22 dic 2026 ($19.9452 MXN/USD, basado en FIX del 21 dic)."
+  },
+  {
+    "fecha": "2026-12-23",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3599.6,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid, ~7:33 AM CDMX (8:33 AM NY, tras dato PCE)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3598.5,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": 1.1,
+    "cambio_pct": 0.03,
+    "cambio_texto": "+$1.10 (+0.03%) vs cierre previo $3,598.50; bid $3,599.60; rango $3,581.90–$3,613.90",
+    "usd_mxn": 19.964,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-22",
+    "usd_mxn_fuente": "Banxico FIX / DOF (publicado 23 dic 2026)",
+    "usd_mxn_url": "https://dolardof.com/",
+    "mxn_por_gramo": 2310.43,
+    "mxn_por_gramo_aproximado": true,
+    "drivers": [
+      {
+        "titulo": "Inflación PCE de noviembre: subyacente anual sube a 3.4%",
+        "detalle": "El BEA reportó PCE general +0.1% mensual (3.8% anual) y Core PCE +0.2% mensual (3.4% anual, máximo de 3 años y arriba del 3.3% esperado), manteniendo ~83% de probabilidad de alza de la Fed en enero (CME FedWatch).",
+        "fuente": "BEA / CNBC",
+        "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+      },
+      {
+        "titulo": "Petróleo baja más de $2 al enfriarse tensión con Irán",
+        "detalle": "El crudo retrocedió más de $2 luego de que Trump dijera que no hay un plan inmediato de nueva acción militar contra Irán, quitando presión energética y ayudando al oro a sostenerse cerca de $3,600 tras marcar ayer un mínimo de 3 semanas.",
+        "fuente": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/23/gold-price-today-federal-reserve-metals.html"
+      },
+      {
+        "titulo": "Semana corta de Navidad y próximo catalizador: Minutas de la Fed (30 dic)",
+        "detalle": "Con menor volumen navideño el oro pelea el nivel de $3,600/oz rumbo a su mayor caída anual desde 2013; el siguiente evento clave en calendario son las minutas de la Fed el miércoles 30 de diciembre a la 1:00 PM CDMX.",
+        "fuente": "FXStreet / Calendario",
+        "url": "https://www.fxstreet.com/news/gold-consolidates-near-3-600-ahead-of-us-pce-inflation-data-202612231039"
+      }
+    ],
+    "lectura": "PCE subyacente anual sube a 3.4% (máximo de 3 años), pero petróleo más bajo da respiro cerca de $3,600; llevarla con calma en semana corta de Navidad. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/43ff98ae111281afbf98d61f182bed83?pvs=204",
+    "notas": "Tipo de cambio DOF publicado el 23 dic 2026 ($19.9640 MXN/USD, basado en FIX del 22 dic). Dato PCE noviembre publicado a las 7:30 AM CDMX."
   }
 ]
