@@ -2102,5 +2102,48 @@
     "lectura": "PCE subyacente anual sube a 3.4% (máximo de 3 años), pero petróleo más bajo da respiro cerca de $3,600; llevarla con calma en semana corta de Navidad. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/43ff98ae111281afbf98d61f182bed83?pvs=204",
     "notas": "Tipo de cambio DOF publicado el 23 dic 2026 ($19.9640 MXN/USD, basado en FIX del 22 dic). Dato PCE noviembre publicado a las 7:30 AM CDMX."
+  },
+  {
+    "fecha": "2026-12-24",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3642.6,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid, ~7:38 AM CDMX (8:38 AM NY)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3624.9,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": 17.7,
+    "cambio_pct": 0.49,
+    "cambio_texto": "+$17.70 (+0.49%) vs cierre previo $3,624.90; bid $3,642.60; rango $3,605.80–$3,663.30",
+    "usd_mxn": 19.9072,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-24",
+    "usd_mxn_fuente": "DOF / Banxico FIX",
+    "usd_mxn_url": "https://dolardof.com/",
+    "mxn_por_gramo": 2331.38,
+    "mxn_por_gramo_aproximado": null,
+    "drivers": [
+      {
+        "titulo": "Respiro del dólar tras el PCE de noviembre",
+        "detalle": "El índice dólar retrocedió ligeramente (~0.1%) en una sesión tranquila de Nochebuena, permitiendo que el oro rebotara hacia $3,642–$3,655/oz (rango intradía Kitco $3,605.80–$3,663.30) después de que el PCE mensual de noviembre saliera en línea con lo esperado gracias a menores costos de energía.",
+        "fuente": "CNBC / Reuters",
+        "url": "https://www.cnbc.com/2026/12/24/gold-price-today-federal-reserve-metals.html"
+      },
+      {
+        "titulo": "Apuestas de subida de la Fed y bonos arriba del 5%",
+        "detalle": "La inflación subyacente sigue pegajosa y el mercado descuenta ~85% de probabilidad de una subida de 25 pb de la Fed en enero y ~63% para otra en marzo (CME FedWatch). El bono del Tesoro a 10 años se mantiene arriba de 5% (~5.024%), limitando el avance del oro.",
+        "fuente": "Investing.com / Reuters",
+        "url": "https://www.investing.com/news/forex-news/us-yields-hover-above-5-after-hitting-twoweek-highs-on-sticky-inflation-fears-5103843"
+      },
+      {
+        "titulo": "Poca liquidez por Navidad",
+        "detalle": "La subasta de Londres (LBMA 10:30 AM) fijó alrededor de $3,643/oz antes del cierre anticipado por Nochebuena, y mañana viernes 25 casi todos los mercados permanecerán cerrados. Próximo evento en calendario: Minutas de la Fed el miércoles 30 de diciembre (1:00 PM CDMX).",
+        "fuente": "BullionVault",
+        "url": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-christmas-dollar-122420261"
+      }
+    ],
+    "lectura": "Rebote ligero con dólar más suave en Nochebuena, pero apuestas de subida de la Fed en enero (~85%) y bono a 10 años arriba de 5% limitan el avance; esperar liquidez normal la próxima semana. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/440f98ae11128193b483d456bab84bed?pvs=204",
+    "notas": "Nochebuena (24 dic 2026): sesión con poco volumen y cierre anticipado en Londres."
   }
 ]
