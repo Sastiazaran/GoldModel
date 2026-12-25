@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-25",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3636.1,
+  "precio_aproximado": null,
+  "precio_fuente": "Kitco bid (feriado Navidad, refleja cierre Nochebuena), ~7:39 AM CDMX (8:39 AM NY)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3624.9,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": 11.2,
+  "cambio_pct": 0.31,
+  "cambio_texto": "+$11.20 (+0.31%) vs cierre previo $3,624.90; bid $3,636.10; rango $3,635.80–$3,637.80 (mercados cerrados por Navidad)",
+  "usd_mxn": 19.851,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-25",
+  "usd_mxn_fuente": "DOF / Banxico FIX",
+  "usd_mxn_url": "https://dolardof.com/",
+  "mxn_por_gramo": 2320.65,
+  "mxn_por_gramo_aproximado": null,
+  "drivers": [
+    {
+      "titulo": "Mercados cerrados por Navidad tras leve respiro del dólar",
+      "detalle": "En la sesión corta de Nochebuena el oro subió +0.31% en Kitco ($3,636.10/oz; cierre $3,637.04 en GoldPrice.com) mientras el índice dólar retrocedió ~0.2%, aunque ligó su tercera semana consecutiva a la baja y va por su mayor caída anual desde 2013 (>15%). Hoy viernes 25 los mercados están cerrados.",
+      "fuente": "Kitco News / CNBC / Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-24/gold-heads-third-straight-weekly-loss-fed-rate-hike-concerns"
+    },
+    {
+      "titulo": "Fed restrictiva y tasas altas siguen poniendo techo",
+      "detalle": "La inflación subyacente persistente y un PIB del 3T sólido mantienen ~85% de probabilidad de una subida de 25 pb de la Fed en enero y ~63% para otra en marzo (CME FedWatch), con el bono del Tesoro a 10 años arriba de 5%.",
+      "fuente": "FXStreet / CNBC",
+      "url": "https://www.fxstreet.com/news/gold-gains-ground-above-3-600-but-hawkish-fed-outlook-remains-a-headwind-202612241106"
+    },
+    {
+      "titulo": "Petróleo a la baja al enfriarse tensiones con Irán",
+      "detalle": "Brent ($90.53) y WTI ($80.88) extendieron pérdidas el jueves luego de que Trump descartara acción militar inmediata contra Irán, quitando algo de prima geopolítica al oro. Próximo evento: Minutas de la Fed el miércoles 30 de diciembre (1:00 PM CDMX).",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+    }
+  ],
+  "lectura": "Mercados cerrados por Navidad tras cierre de Nochebuena en $3,636.10 (+0.31%); dólar dio leve respiro pero Fed restrictiva (~85% subida en enero) y bono 10 años arriba de 5% mantienen presión. Esperar reapertura y liquidez normal la próxima semana. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/441f98ae1112814ea67ad17df100b90d?pvs=204",
+  "notas": "Navidad (25 dic 2026): mercados cerrados en EE. UU., Londres y México; precio Kitco refleja el cierre de Nochebuena."
+}
