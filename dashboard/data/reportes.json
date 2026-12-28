@@ -2188,5 +2188,48 @@
     "lectura": "Mercados cerrados por Navidad tras cierre de Nochebuena en $3,636.10 (+0.31%); dólar dio leve respiro pero Fed restrictiva (~85% subida en enero) y bono 10 años arriba de 5% mantienen presión. Esperar reapertura y liquidez normal la próxima semana. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/441f98ae1112814ea67ad17df100b90d?pvs=204",
     "notas": "Navidad (25 dic 2026): mercados cerrados en EE. UU., Londres y México; precio Kitco refleja el cierre de Nochebuena."
+  },
+  {
+    "fecha": "2026-12-28",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3588.3,
+    "precio_aproximado": null,
+    "precio_fuente": null,
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3635.8,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": -47.5,
+    "cambio_pct": -1.31,
+    "cambio_texto": "−$47.50 (−1.31%) vs cierre previo $3,635.80; bid $3,588.30; rango $3,581.10–$3,643.90",
+    "usd_mxn": 19.851,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-24",
+    "usd_mxn_fuente": "Banxico FIX (SIE SF43718)",
+    "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp",
+    "mxn_por_gramo": 2290.14,
+    "mxn_por_gramo_aproximado": null,
+    "drivers": [
+      {
+        "titulo": "Dólar firme y apuestas de más alzas de la Fed",
+        "detalle": "El oro cayó más de 1% el lunes; el índice dólar subió ~0.3% y CME FedWatch da ~83–85% de probabilidad a una subida en enero y >60% a otra en marzo, con el bono a 10 años arriba de 5%.",
+        "fuente": "FXStreet / Reuters",
+        "url": "https://www.fxstreet.com/news/gold-weakens-amid-fed-hike-bets-elevated-us-bond-yields-and-bullish-usd-202612280604"
+      },
+      {
+        "titulo": "Tensión geopolítica favorece al dólar, no al oro",
+        "detalle": "Irán reportó tres buques tanque incendiados por minas al este de Ormuz y dijo haber derribado un dron de EE. UU.; Trump anunció un ataque de precisión contra Cuba. La prima de riesgo ha favorecido al dólar como refugio.",
+        "fuente": "FXStreet",
+        "url": "https://www.fxstreet.com/news/gold-weakens-amid-fed-hike-bets-elevated-us-bond-yields-and-bullish-usd-202612280604"
+      },
+      {
+        "titulo": "Semana corta: minutas de la Fed el miércoles 30",
+        "detalle": "Calendario ligero y poca liquidez de fin de año; balanza comercial de bienes hoy y minutas del FOMC (reunión 8–9 dic) el miércoles 30 a la 1:00 PM CDMX como catalizador principal.",
+        "fuente": "Kitco News",
+        "url": "https://www.kitco.com/news/article/2026-12-24/gold-looks-fed-minutes-jobless-claims-direction-holiday-shortened-week"
+      }
+    ],
+    "lectura": "Oro bajo presión cerca de $3,580–3,600 por dólar firme y Fed restrictiva (~85% subida en enero); con poca liquidez de fin de año y minutas de la Fed el miércoles 30, conviene no precipitarse. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/444f98ae111281118b13f9493b4fd7ac",
+    "notas": "Primer día hábil tras Navidad; semana corta de fin de año."
   }
 ]
