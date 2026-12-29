@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-29",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3591.7,
+  "precio_aproximado": null,
+  "precio_fuente": "Kitco bid (cotización de las 2:39 AM CDMX, la más reciente que sirvió la página a las ~7:45 AM CDMX)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3592.9,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": -1.2,
+  "cambio_pct": -0.03,
+  "cambio_texto": "−$1.20 (−0.03%) vs cierre previo $3,592.90; bid $3,591.70; rango $3,583.30–$3,625.00",
+  "usd_mxn": 19.9152,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-28",
+  "usd_mxn_fuente": "Banxico FIX (SIE SF43718)",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp",
+  "mxn_por_gramo": 2299.72,
+  "mxn_por_gramo_aproximado": null,
+  "drivers": [
+    {
+      "titulo": "Rebote por gangas que no aguantó",
+      "detalle": "El oro subió ~0.3% en Asia por la pausa del dólar y compras de oportunidad (Reuters: $3,605.02 a las 10:22 GMT), pero tras tocar $3,625 se desinfló a ~$3,589 en la mañana de NY.",
+      "fuente": "Reuters",
+      "url": "https://www.reuters.com/latam/economia/KLQKK44U2ZPKXNMDFBQXMV6SFI-2026-12-29/"
+    },
+    {
+      "titulo": "Bono a 10 años ~5.10% y Fed restrictiva",
+      "detalle": "El rendimiento del Tesoro a 10 años subió a ~5.10% (máximo desde el 4 dic), el índice dólar ronda 106.4 y CME FedWatch da ~83% de probabilidad a otra subida en enero.",
+      "fuente": "Gold Eagle / FXStreet / Reuters",
+      "url": "https://www.gold-eagle.com/morning-roundup-gold-slips-back-under-3600-fed-minutes-loom"
+    },
+    {
+      "titulo": "Minutas de la Fed el miércoles 30 y peor año desde 2013",
+      "detalle": "Las minutas de la reunión del 8–9 dic salen el miércoles 30 a la 1:00 PM CDMX; el oro va rumbo a su mayor caída anual desde 2013 (>16%).",
+      "fuente": "Reuters vía Mint",
+      "url": "https://www.livemint.com/market/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues-11798504488032.html"
+    }
+  ],
+  "lectura": "Oro plano cerca de $3,590 tras caer >1% ayer; bono a 10 años ~5.10% y >80% de probabilidad de alza de la Fed en enero lo frenan. Mejor esperar a las minutas de la Fed del miércoles 30 antes de mover algo. No es asesoría financiera.",
+  "notion_url": "https://app.notion.com/p/445f98ae1112812daf3fdd3c2528505e",
+  "notas": "Semana corta de fin de año; la cotización de Kitco disponible era de la madrugada (Gold Eagle: $3,589.20 a las 7:21 AM ET)."
+}
