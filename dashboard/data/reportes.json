@@ -2274,5 +2274,48 @@
     "lectura": "Oro plano cerca de $3,590 tras caer >1% ayer; bono a 10 años ~5.10% y >80% de probabilidad de alza de la Fed en enero lo frenan. Mejor esperar a las minutas de la Fed del miércoles 30 antes de mover algo. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/445f98ae1112812daf3fdd3c2528505e",
     "notas": "Semana corta de fin de año; la cotización de Kitco disponible era de la madrugada (Gold Eagle: $3,589.20 a las 7:21 AM ET)."
+  },
+  {
+    "fecha": "2026-12-30",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3527.4,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid (cotización 08:33 ET = 7:33 AM CDMX)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3542.2,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": -14.8,
+    "cambio_pct": -0.42,
+    "cambio_texto": "−$14.80 (−0.42%) vs cierre previo $3,542.20; bid $3,527.40; rango $3,520.80–$3,573.70",
+    "usd_mxn": 19.8885,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-29",
+    "usd_mxn_fuente": "Banxico FIX (SIE SF43718)",
+    "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp",
+    "mxn_por_gramo": 2255.53,
+    "mxn_por_gramo_aproximado": null,
+    "drivers": [
+      {
+        "titulo": "Mínimo de cinco semanas y rebote técnico",
+        "detalle": "Ayer cayó ~1.4%. Hoy Reuters lo tenía +0.3% en $3,550.19 a las 09:38 GMT tras tocar $3,530.70, lo más bajo desde el 25 nov; a las 7:33 AM CDMX Kitco marcaba $3,527.40.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-minutes-rate-clues-2026-12-30/"
+      },
+      {
+        "titulo": "Dólar en máximo de 22 meses y Fed restrictiva",
+        "detalle": "El dólar ronda su máximo de 22 meses; CME FedWatch da 85% a otra subida en enero. Capital Economics ve poco espacio para que el oro suba en el corto plazo.",
+        "fuente": "CNBC (Reuters)",
+        "url": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html"
+      },
+      {
+        "titulo": "Minutas de la Fed hoy y peor año desde 2013",
+        "detalle": "Las minutas de la reunión del 8–9 dic salen hoy a la 1:00 PM CDMX; el oro va por su cuarta caída mensual y su mayor caída anual desde 2013 (>17%).",
+        "fuente": "Kitco News",
+        "url": "https://www.kitco.com/opinion/2026-12-29/gold-price-falls-five-week-low-ahead-fed-minutes"
+      }
+    ],
+    "lectura": "Oro en mínimos de cinco semanas (~$3,527) con el dólar cerca de su máximo en 22 meses y 85% de probabilidad de alza de la Fed en enero. Mejor esperar a las minutas de hoy (1:00 PM CDMX) y, si se compra, en partes. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/446f98ae11128186adb2d791d1f22008",
+    "notas": "Semana corta de fin de año; Reuters: $3,550.19 a las 09:38 GMT antes de volver a bajar."
   }
 ]
