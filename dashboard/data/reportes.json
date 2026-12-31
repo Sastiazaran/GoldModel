@@ -2317,5 +2317,48 @@
     "lectura": "Oro en mínimos de cinco semanas (~$3,527) con el dólar cerca de su máximo en 22 meses y 85% de probabilidad de alza de la Fed en enero. Mejor esperar a las minutas de hoy (1:00 PM CDMX) y, si se compra, en partes. No es asesoría financiera.",
     "notion_url": "https://app.notion.com/p/446f98ae11128186adb2d791d1f22008",
     "notas": "Semana corta de fin de año; Reuters: $3,550.19 a las 09:38 GMT antes de volver a bajar."
+  },
+  {
+    "fecha": "2026-12-31",
+    "sesion": "con_registro",
+    "precio_usd_oz": 3557.4,
+    "precio_aproximado": null,
+    "precio_fuente": "Kitco bid (cotización 8:36 AM ET = 7:36 AM CDMX)",
+    "precio_url": "https://www.kitco.com/charts/gold",
+    "cierre_previo_usd_oz": 3525.1,
+    "cierre_previo_aproximado": null,
+    "cambio_usd": 32.3,
+    "cambio_pct": 0.92,
+    "cambio_texto": "+$32.30 (+0.92%) vs cierre previo $3,525.10; bid $3,557.40; rango $3,508.50–$3,580.30",
+    "usd_mxn": 20.0067,
+    "usd_mxn_tipo": "banxico_fix",
+    "usd_mxn_fecha": "2026-12-30",
+    "usd_mxn_fuente": "Banxico FIX (SIE SF43718)",
+    "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp",
+    "mxn_por_gramo": 2288.23,
+    "mxn_por_gramo_aproximado": null,
+    "drivers": [
+      {
+        "titulo": "Rebote tras mínimo de cinco semanas; peor año desde 2013",
+        "detalle": "Reuters: spot +1.3% a $3,571.14 a las 07:04 GMT tras tocar lo más bajo desde el 25 nov; −17% en 2026 y ~−36% desde el récord de enero ($5,594.82). Romper $3,500 podría llevarlo a $3,400 (Waterer).",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/world/india/gold-heads-biggest-annual-drop-since-2013-hawkish-fed-outlook-2026-12-31/"
+      },
+      {
+        "titulo": "Minutas de la Fed duras",
+        "detalle": "Las minutas del 8–9 dic muestran que la Fed ve necesarias más alzas en 2027; dos miembros apoyaban 50 pb en diciembre. CME FedWatch: 85% de alza en enero.",
+        "fuente": "Kitco News",
+        "url": "https://www.kitco.com/news/article/2026-12-30/fomc-minutes-show-fed-sees-more-hikes-needed-2027-two-voters-favored-50-bps"
+      },
+      {
+        "titulo": "Irán y petróleo",
+        "detalle": "El Brent sube ~5% a casi $90 por especulación de nuevos ataques de EE. UU. a Irán; el cobre sube hasta 9% por aranceles de 15% desde el 1 de enero.",
+        "fuente": "Reuters",
+        "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-31/"
+      }
+    ],
+    "lectura": "Rebote de fin de año (+0.9%) tras mínimo de cinco semanas, con petróleo al alza por Irán; pero Fed dura (más alzas en 2027, 85% enero) y tendencia bajista. Vigilar $3,500; si se compra, en partes. No es asesoría financiera.",
+    "notion_url": "https://app.notion.com/p/447f98ae111281c9939ed1a11de36b38",
+    "notas": "Último día hábil del año; 1 de enero mercados cerrados. StoneX (O'Connell, vía BullionVault) pasó a neutral."
   }
 ]
