@@ -1,0 +1,43 @@
+{
+  "fecha": "2027-01-01",
+  "sesion": "con_registro",
+  "precio_usd_oz": 3575.4,
+  "precio_aproximado": null,
+  "precio_fuente": "Kitco bid (cotización 8:29 AM ET = 7:29 AM CDMX; feriado de Año Nuevo, mercados cerrados: último precio de la sesión del 31 dic)",
+  "precio_url": "https://www.kitco.com/charts/gold",
+  "cierre_previo_usd_oz": 3525.1,
+  "cierre_previo_aproximado": null,
+  "cambio_usd": 50.3,
+  "cambio_pct": 1.43,
+  "cambio_texto": "+$50.30 (+1.43%) vs cierre previo $3,525.10 (30 dic); bid $3,575.40; Comex feb cerró 31 dic en $3,584.70 (+$64.10, +1.82%)",
+  "usd_mxn": 20.0343,
+  "usd_mxn_tipo": "banxico_fix",
+  "usd_mxn_fecha": "2026-12-31",
+  "usd_mxn_fuente": "Banxico FIX (SIE SF43718)",
+  "usd_mxn_url": "https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp",
+  "mxn_por_gramo": 2302.98,
+  "mxn_por_gramo_aproximado": null,
+  "drivers": [
+    {
+      "titulo": "2026: peor año desde 2013",
+      "detalle": "Comex cerró 2026 en $3,584.70, −$740.90 (−17.13%), la mayor caída anual en dólares registrada; el 31 dic subió $64.10 (+1.82%) y rompió tres sesiones a la baja.",
+      "fuente": "Dow Jones vía Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612313361/comex-gold-ends-the-year-1713-lower-at-358470-data-talk"
+    },
+    {
+      "titulo": "Fed y bancos centrales subiendo tasas",
+      "detalle": "Reuters: bancos centrales subieron tasas por la inflación de la guerra con Irán (petróleo alto, dólar en máximo de 22 meses); la Fed subió dos veces en 2026, a 4.00–4.25%.",
+      "fuente": "Reuters vía BusinessDay",
+      "url": "https://www.businessday.co.za/markets/2026-12-31-gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/"
+    },
+    {
+      "titulo": "Perspectiva 2027",
+      "detalle": "J.P. Morgan pronostica $4,500/oz para el 4T 2027 y espera dos alzas de la Fed en el 1T antes de una pausa.",
+      "fuente": "Kitco News (X)",
+      "url": "https://x.com/KitcoNewsNOW/status/2138705512262959517"
+    }
+  ],
+  "lectura": "Feriado: precio del cierre del 31 dic tras rebote de +1.4%; 2026 cerró −17%. Fed dura y dólar fuerte siguen pesando; próximos datos: JOLTS 5 ene y empleo 8 ene. Si se compra, en partes. No es asesoría financiera.",
+  "notion_url": null,
+  "notas": "1 de enero de 2027, Año Nuevo: mercados cerrados; reabren el lunes 4 de enero."
+}
